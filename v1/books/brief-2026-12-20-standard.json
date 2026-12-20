@@ -1,0 +1,552 @@
+{
+  "id": "brief-2026-12-20-standard",
+  "title": {
+    "en": "Good news, 20 December",
+    "es": "Buenas noticias, 20 de diciembre",
+    "fr": "Bonnes nouvelles, 20 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ (Good News Network, 18 December 2026, from the Colombian Ministry of Environment); ‘Built by Galileo’: the Newly-Discovered Words Changing the History of the Telescope (Good News Network, 18 December 2026, from a University of Limerick study in Annals of Science); She Received 500,000 Christmas Cards as a Dying Wish, Then Lived to Tell the Story 66 Years Later (Good News Network, 18 December 2026, first reported by WSLS 10). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/; https://www.minambiente.gov.co/milagro-en-el-orinoco-19-cocodrilos-regresan-a-su-habitat-en-una-apuesta-del-gobierno-de-la-espriella-por-recuperar-a-la-especie/; https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/; https://www.ul.ie/news/ul-researchers-discovery-may-alter-history-with-the-most-detailed-technical-analysis-yet-of-a-galileo-telescope; https://www.tandfonline.com/doi/full/10.1080/00033790.2026.2661195; https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/; https://www.wsls.com/news/local/2026/12/16/woman-receives-500k-christmas-cards/",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "Rare crocodiles return to the wild in Colombia, an old text links Galileo to a new kind of telescope, and a woman remembers half a million Christmas cards.",
+    "es": "Unos cocodrilos raros vuelven a la naturaleza en Colombia, un texto antiguo relaciona a Galileo con un nuevo tipo de telescopio y una mujer recuerda medio millón de tarjetas de Navidad.",
+    "fr": "Des crocodiles rares retrouvent la nature en Colombie, un texte ancien relie Galilée à un nouveau type de lunette et une femme se souvient d'un demi-million de cartes de Noël."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Sunday 20 December.",
+                "es": "del domingo 20 de diciembre.",
+                "fr": "du dimanche 20 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Colombia, Spain and the United States.",
+                "es": "de Colombia, España y Estados Unidos.",
+                "fr": "venues de Colombie, d'Espagne et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Nineteen critically endangered crocodiles",
+                "es": "Diecinueve cocodrilos en peligro crítico de extinción",
+                "fr": "Dix-neuf crocodiles en danger critique d'extinction"
+              }
+            },
+            {
+              "text": {
+                "en": "have returned to the wild in Colombia.",
+                "es": "han vuelto a la naturaleza en Colombia.",
+                "fr": "ont retrouvé la nature en Colombie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The Orinoco crocodile",
+                "es": "El cocodrilo del Orinoco",
+                "fr": "Le crocodile de l'Orénoque"
+              }
+            },
+            {
+              "text": {
+                "en": "was hunted almost to extinction",
+                "es": "estuvo a punto de extinguirse",
+                "fr": "a failli disparaître,"
+              }
+            },
+            {
+              "text": {
+                "en": "for its valuable skin.",
+                "es": "porque lo cazaban por su valiosa piel.",
+                "fr": "chassé pour sa peau précieuse."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Before their release,",
+                "es": "Antes de su liberación,",
+                "fr": "Avant d'être relâchés,"
+              }
+            },
+            {
+              "text": {
+                "en": "these animals learned to hunt",
+                "es": "estos animales aprendieron a cazar",
+                "fr": "ces animaux ont appris à chasser"
+              }
+            },
+            {
+              "text": {
+                "en": "and to live away from people.",
+                "es": "y a vivir lejos de la gente.",
+                "fr": "et à vivre loin des humains."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then an air force plane carried them",
+                "es": "Después, un avión de la fuerza aérea los llevó",
+                "fr": "Puis un avion de l'armée de l'air les a transportés"
+              }
+            },
+            {
+              "text": {
+                "en": "to El Tuparro National Natural Park,",
+                "es": "al Parque Nacional Natural El Tuparro,",
+                "fr": "jusqu'au parc national naturel El Tuparro,"
+              }
+            },
+            {
+              "text": {
+                "en": "in the east of the country.",
+                "es": "en el este del país.",
+                "fr": "dans l'est du pays."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A team of 21 people,",
+                "es": "Un equipo de 21 personas,",
+                "fr": "Une équipe de 21 personnes,"
+              }
+            },
+            {
+              "text": {
+                "en": "including vets and biologists,",
+                "es": "entre ellas veterinarios y biólogos,",
+                "fr": "dont des vétérinaires et des biologistes,"
+              }
+            },
+            {
+              "text": {
+                "en": "travelled with them.",
+                "es": "viajó con ellos.",
+                "fr": "a voyagé avec eux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each crocodile is now being monitored,",
+                "es": "Ahora se hace un seguimiento de cada cocodrilo,",
+                "fr": "Chaque crocodile est maintenant suivi,"
+              }
+            },
+            {
+              "text": {
+                "en": "and the government says",
+                "es": "y el Gobierno dice",
+                "fr": "et le gouvernement annonce"
+              }
+            },
+            {
+              "text": {
+                "en": "that many more will follow.",
+                "es": "que llegarán muchos más.",
+                "fr": "que beaucoup d'autres suivront."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A newly found text",
+                "es": "Un texto recién descubierto",
+                "fr": "Un texte récemment découvert"
+              }
+            },
+            {
+              "text": {
+                "en": "may rewrite the history of the telescope.",
+                "es": "podría reescribir la historia del telescopio.",
+                "fr": "pourrait réécrire l'histoire de la lunette."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 1666,",
+                "es": "En 1666,",
+                "fr": "En 1666,"
+              }
+            },
+            {
+              "text": {
+                "en": "a Spanish friar called Ignacio Muñoz",
+                "es": "un fraile español llamado Ignacio Muñoz",
+                "fr": "un religieux espagnol nommé Ignacio Muñoz"
+              }
+            },
+            {
+              "text": {
+                "en": "described a telescope with four lenses,",
+                "es": "describió un telescopio con cuatro lentes,",
+                "fr": "a décrit une lunette à quatre lentilles,"
+              }
+            },
+            {
+              "text": {
+                "en": "piece by piece.",
+                "es": "pieza por pieza.",
+                "fr": "pièce par pièce."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He wrote that Galileo had made it.",
+                "es": "Escribió que lo había fabricado Galileo.",
+                "fr": "Il a écrit que Galilée l'avait fabriquée."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Until now,",
+                "es": "Hasta ahora,",
+                "fr": "Jusqu'ici,"
+              }
+            },
+            {
+              "text": {
+                "en": "the earliest known telescopes of this type",
+                "es": "los telescopios de este tipo más antiguos que se conocían",
+                "fr": "les plus anciennes lunettes connues de ce type"
+              }
+            },
+            {
+              "text": {
+                "en": "dated from around 1643.",
+                "es": "eran de alrededor de 1643.",
+                "fr": "dataient d'environ 1643."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "If the friar was right,",
+                "es": "Si el fraile tenía razón,",
+                "fr": "Si le religieux avait raison,"
+              }
+            },
+            {
+              "text": {
+                "en": "Galileo was testing the design",
+                "es": "Galileo ya probaba este diseño",
+                "fr": "Galilée testait déjà ce modèle"
+              }
+            },
+            {
+              "text": {
+                "en": "by 1630 at the latest.",
+                "es": "en 1630 como muy tarde.",
+                "fr": "en 1630 au plus tard."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "José María Moreno Madrid,",
+                "es": "José María Moreno Madrid,",
+                "fr": "José María Moreno Madrid,"
+              }
+            },
+            {
+              "text": {
+                "en": "of the University of Limerick in Ireland,",
+                "es": "de la Universidad de Limerick, en Irlanda,",
+                "fr": "de l'université de Limerick, en Irlande,"
+              }
+            },
+            {
+              "text": {
+                "en": "found the text in a Spanish archive.",
+                "es": "encontró el texto en un archivo español.",
+                "fr": "a trouvé le texte dans des archives espagnoles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is the only evidence so far,",
+                "es": "Por ahora es la única prueba,",
+                "fr": "C'est la seule preuve pour l'instant,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he hopes to see more.",
+                "es": "y él espera que aparezcan más.",
+                "fr": "et il espère que d'autres apparaîtront."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A girl who was not expected to live",
+                "es": "Una niña a la que daban por perdida",
+                "fr": "Une petite fille que l'on croyait condamnée"
+              }
+            },
+            {
+              "text": {
+                "en": "is now 75,",
+                "es": "tiene ahora 75 años",
+                "fr": "a aujourd'hui 75 ans"
+              }
+            },
+            {
+              "text": {
+                "en": "and still loves Christmas cards.",
+                "es": "y todavía adora las tarjetas de Navidad.",
+                "fr": "et adore toujours les cartes de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 1960, Dorothy Ridgeway, from Virginia,",
+                "es": "En 1960, Dorothy Ridgeway, de Virginia,",
+                "fr": "En 1960, Dorothy Ridgeway, de Virginie,"
+              }
+            },
+            {
+              "text": {
+                "en": "was nine years old",
+                "es": "tenía nueve años",
+                "fr": "avait neuf ans"
+              }
+            },
+            {
+              "text": {
+                "en": "and had a rare disease.",
+                "es": "y una enfermedad rara.",
+                "fr": "et souffrait d'une maladie rare."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "She wished for Christmas cards,",
+                "es": "Su deseo era recibir tarjetas de Navidad,",
+                "fr": "Elle rêvait de recevoir des cartes de Noël,"
+              }
+            },
+            {
+              "text": {
+                "en": "and the news travelled around the world.",
+                "es": "y la noticia dio la vuelta al mundo.",
+                "fr": "et la nouvelle a fait le tour du monde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More than half a million arrived,",
+                "es": "Llegaron más de medio millón,",
+                "fr": "Plus d'un demi-million sont arrivées,"
+              }
+            },
+            {
+              "text": {
+                "en": "from places such as England, Finland and Russia.",
+                "es": "de lugares como Inglaterra, Finlandia y Rusia.",
+                "fr": "de pays comme l'Angleterre, la Finlande et la Russie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They filled the one-room post office,",
+                "es": "Llenaron la diminuta oficina de correos,",
+                "fr": "Elles ont rempli le minuscule bureau de poste,"
+              }
+            },
+            {
+              "text": {
+                "en": "and neighbours helped to sort them.",
+                "es": "y los vecinos ayudaron a clasificarlas.",
+                "fr": "et les voisins ont aidé à les trier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Even the president's wife,",
+                "es": "Hasta la esposa del presidente,",
+                "fr": "Même l'épouse du président,"
+              }
+            },
+            {
+              "text": {
+                "en": "Mamie Eisenhower, sent one.",
+                "es": "Mamie Eisenhower, envió una.",
+                "fr": "Mamie Eisenhower, en a envoyé une."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Dorothy beat the disease,",
+                "es": "Dorothy venció la enfermedad,",
+                "fr": "Dorothy a vaincu la maladie,"
+              }
+            },
+            {
+              "text": {
+                "en": "and 66 years later",
+                "es": "y 66 años después",
+                "fr": "et 66 ans plus tard,"
+              }
+            },
+            {
+              "text": {
+                "en": "she has told her story",
+                "es": "ha contado su historia",
+                "fr": "elle a raconté son histoire"
+              }
+            },
+            {
+              "text": {
+                "en": "to a local television station.",
+                "es": "a una televisión local.",
+                "fr": "à une télévision locale."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar,",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Sunday.",
+                "es": "y que tengas un buen domingo.",
+                "fr": "et bon dimanche."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

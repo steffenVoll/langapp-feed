@@ -1,0 +1,370 @@
+{
+  "id": "brief-2026-12-20-simple",
+  "title": {
+    "en": "Good news, 20 December",
+    "es": "Buenas noticias, 20 de diciembre",
+    "fr": "Bonnes nouvelles, 20 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ (Good News Network, 18 December 2026, from the Colombian Ministry of Environment); ‘Built by Galileo’: the Newly-Discovered Words Changing the History of the Telescope (Good News Network, 18 December 2026, from a University of Limerick study in Annals of Science); She Received 500,000 Christmas Cards as a Dying Wish, Then Lived to Tell the Story 66 Years Later (Good News Network, 18 December 2026, first reported by WSLS 10). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/; https://www.minambiente.gov.co/milagro-en-el-orinoco-19-cocodrilos-regresan-a-su-habitat-en-una-apuesta-del-gobierno-de-la-espriella-por-recuperar-a-la-especie/; https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/; https://www.ul.ie/news/ul-researchers-discovery-may-alter-history-with-the-most-detailed-technical-analysis-yet-of-a-galileo-telescope; https://www.tandfonline.com/doi/full/10.1080/00033790.2026.2661195; https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/; https://www.wsls.com/news/local/2026/12/16/woman-receives-500k-christmas-cards/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "Rare crocodiles return to the wild in Colombia, an old text links Galileo to a new kind of telescope, and a woman remembers half a million Christmas cards.",
+    "es": "Unos cocodrilos raros vuelven a la naturaleza en Colombia, un texto antiguo relaciona a Galileo con un nuevo tipo de telescopio y una mujer recuerda medio millón de tarjetas de Navidad.",
+    "fr": "Des crocodiles rares retrouvent la nature en Colombie, un texte ancien relie Galilée à un nouveau type de lunette et une femme se souvient d'un demi-million de cartes de Noël."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Sunday 20 December.",
+                "es": "del domingo 20 de diciembre.",
+                "fr": "du dimanche 20 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Nineteen rare crocodiles are back",
+                "es": "Diecinueve cocodrilos raros han vuelto",
+                "fr": "Dix-neuf crocodiles rares sont de retour"
+              }
+            },
+            {
+              "text": {
+                "en": "in the wild in Colombia.",
+                "es": "a la naturaleza en Colombia.",
+                "fr": "dans la nature en Colombie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are called Orinoco crocodiles.",
+                "es": "Se llaman cocodrilos del Orinoco.",
+                "fr": "On les appelle crocodiles de l'Orénoque."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "People hunted them for their skin,",
+                "es": "La gente los cazaba por su piel,",
+                "fr": "On les chassait pour leur peau,"
+              }
+            },
+            {
+              "text": {
+                "en": "and they almost disappeared.",
+                "es": "y casi desaparecieron.",
+                "fr": "et ils ont failli disparaître."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Before their trip,",
+                "es": "Antes del viaje,",
+                "fr": "Avant le voyage,"
+              }
+            },
+            {
+              "text": {
+                "en": "these animals learned to hunt.",
+                "es": "estos animales aprendieron a cazar.",
+                "fr": "ces animaux ont appris à chasser."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then a big plane",
+                "es": "Después, un avión grande",
+                "fr": "Puis un gros avion"
+              }
+            },
+            {
+              "text": {
+                "en": "took them to a national park.",
+                "es": "los llevó a un parque nacional.",
+                "fr": "les a emmenés dans un parc national."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More crocodiles will follow.",
+                "es": "Más cocodrilos seguirán sus pasos.",
+                "fr": "D'autres crocodiles suivront."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "An old text may change",
+                "es": "Un texto antiguo podría cambiar",
+                "fr": "Un texte ancien pourrait changer"
+              }
+            },
+            {
+              "text": {
+                "en": "the story of the telescope.",
+                "es": "la historia del telescopio.",
+                "fr": "l'histoire de la lunette."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A Spanish friar wrote it in 1666.",
+                "es": "Lo escribió un fraile español en 1666.",
+                "fr": "Un religieux espagnol l'a écrit en 1666."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He described a telescope with four lenses.",
+                "es": "Describió un telescopio con cuatro lentes.",
+                "fr": "Il a décrit une lunette à quatre lentilles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He said Galileo made it.",
+                "es": "Dijo que lo había hecho Galileo.",
+                "fr": "Il a dit que Galilée l'avait fabriquée."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The oldest known telescopes of this kind",
+                "es": "Los telescopios más antiguos de este tipo",
+                "fr": "Les plus anciennes lunettes connues de ce type"
+              }
+            },
+            {
+              "text": {
+                "en": "are from the 1640s.",
+                "es": "son de la década de 1640.",
+                "fr": "datent des années 1640."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "So perhaps Galileo had the idea first.",
+                "es": "Así que quizá Galileo tuvo la idea primero.",
+                "fr": "Galilée a donc peut-être eu l'idée en premier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A girl who was very ill in 1960",
+                "es": "Una niña que estaba muy enferma en 1960",
+                "fr": "Une petite fille très malade en 1960"
+              }
+            },
+            {
+              "text": {
+                "en": "is now 75 years old.",
+                "es": "tiene ahora 75 años.",
+                "fr": "a aujourd'hui 75 ans."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Her name is Dorothy Ridgeway,",
+                "es": "Se llama Dorothy Ridgeway",
+                "fr": "Elle s'appelle Dorothy Ridgeway"
+              }
+            },
+            {
+              "text": {
+                "en": "and she lives in Virginia.",
+                "es": "y vive en Virginia.",
+                "fr": "et elle vit en Virginie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "When she was nine,",
+                "es": "Cuando tenía nueve años,",
+                "fr": "Quand elle avait neuf ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "she asked for Christmas cards.",
+                "es": "pidió tarjetas de Navidad.",
+                "fr": "elle a demandé des cartes de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More than half a million cards arrived.",
+                "es": "Llegaron más de medio millón de tarjetas.",
+                "fr": "Plus d'un demi-million de cartes sont arrivées."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They came from many countries.",
+                "es": "Venían de muchos países.",
+                "fr": "Elles venaient de nombreux pays."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Her neighbours helped to sort them.",
+                "es": "Sus vecinos ayudaron a clasificarlas.",
+                "fr": "Ses voisins ont aidé à les trier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Dorothy got better.",
+                "es": "Dorothy se curó.",
+                "fr": "Dorothy a guéri."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "She still likes to get cards",
+                "es": "Todavía le gusta recibir tarjetas",
+                "fr": "Elle aime toujours recevoir des cartes"
+              }
+            },
+            {
+              "text": {
+                "en": "at Christmas.",
+                "es": "en Navidad.",
+                "fr": "à Noël."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Sunday.",
+                "es": "Que tengas un buen domingo.",
+                "fr": "Passez un bon dimanche."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
