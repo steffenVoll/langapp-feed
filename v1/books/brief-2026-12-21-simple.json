@@ -1,0 +1,383 @@
+{
+  "id": "brief-2026-12-21-simple",
+  "title": {
+    "en": "Good news, 21 December",
+    "es": "Buenas noticias, 21 de diciembre",
+    "fr": "Bonnes nouvelles, 21 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity (Good News Network, 21 December 2026, first reported by ABC News Australia); Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars (Good News Network, 20 December 2026, from images released by NASA's Chandra X-ray Center); How Bogotá Took Back Its Streets With Paint and Plants (Reasons to be Cheerful, 21 December 2026, from figures published by the city of Bogotá and a World Bank case study). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/; https://www.abc.net.au/news/2026-12-08/canberra-man-recycles-one-millionth-container/107474978; https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/; https://chandra.harvard.edu/photo/2026/winter/; https://reasonstobecheerful.world/bogota-barrios-vitales/; https://bogota.gov.co/mi-ciudad/movilidad/administracion-distrital-hizo-entrega-de-primer-barrio-vital-de-bogota; https://documents1.worldbank.org/curated/en/099060123135042769/pdf/P1778510058dd905808852025216be0f230.pdf",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "A man in Canberra recycles a million cans for charity, NASA shares festive pictures of the stars, and a neighbourhood in Bogotá gives its streets back to people.",
+    "es": "Un hombre de Canberra recicla un millón de latas con fines benéficos, la NASA comparte imágenes festivas de las estrellas y un barrio de Bogotá devuelve sus calles a la gente.",
+    "fr": "Un homme de Canberra recycle un million de canettes pour des œuvres caritatives, la NASA partage des images festives des étoiles et un quartier de Bogotá rend ses rues aux habitants."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Monday 21 December.",
+                "es": "del lunes 21 de diciembre.",
+                "fr": "du lundi 21 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man in Australia has recycled",
+                "es": "Un hombre de Australia ha reciclado",
+                "fr": "Un homme en Australie a recyclé"
+              }
+            },
+            {
+              "text": {
+                "en": "one million cans and bottles.",
+                "es": "un millón de latas y botellas.",
+                "fr": "un million de canettes et de bouteilles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ryan Gilligan lives in Canberra,",
+                "es": "Ryan Gilligan vive en Canberra",
+                "fr": "Ryan Gilligan vit à Canberra"
+              }
+            },
+            {
+              "text": {
+                "en": "and he is autistic.",
+                "es": "y es autista.",
+                "fr": "et il est autiste."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2021, his mother started a small business",
+                "es": "En 2021, su madre creó un pequeño negocio",
+                "fr": "En 2021, sa mère a créé une petite entreprise"
+              }
+            },
+            {
+              "text": {
+                "en": "for him.",
+                "es": "para él.",
+                "fr": "pour lui."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now about 70 cafes and other businesses",
+                "es": "Ahora, unas 70 cafeterías y otros negocios",
+                "fr": "Aujourd'hui, environ 70 cafés et autres commerces"
+              }
+            },
+            {
+              "text": {
+                "en": "keep their cans for him.",
+                "es": "le guardan sus latas.",
+                "fr": "gardent leurs canettes pour lui."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He collects them three days a week",
+                "es": "Las recoge tres días a la semana",
+                "fr": "Il les ramasse trois jours par semaine"
+              }
+            },
+            {
+              "text": {
+                "en": "with a helper.",
+                "es": "con un ayudante.",
+                "fr": "avec un accompagnateur."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "So far, he has raised",
+                "es": "Hasta ahora, ha recaudado",
+                "fr": "Jusqu'ici, il a récolté"
+              }
+            },
+            {
+              "text": {
+                "en": "32,000 Australian dollars for charity.",
+                "es": "32.000 dólares australianos para obras benéficas.",
+                "fr": "32 000 dollars australiens pour des œuvres caritatives."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "NASA has shared pictures of space",
+                "es": "La NASA ha compartido imágenes del espacio",
+                "fr": "La NASA a partagé des images de l'espace"
+              }
+            },
+            {
+              "text": {
+                "en": "that look like Christmas.",
+                "es": "que parecen de Navidad.",
+                "fr": "qui font penser à Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They show clouds of gas",
+                "es": "Muestran nubes de gas",
+                "fr": "Elles montrent des nuages de gaz"
+              }
+            },
+            {
+              "text": {
+                "en": "where new stars are born.",
+                "es": "donde nacen nuevas estrellas.",
+                "fr": "où naissent de nouvelles étoiles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "One cloud looks like a reindeer.",
+                "es": "Una nube parece un reno.",
+                "fr": "Un nuage ressemble à un renne."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Another looks like an angel",
+                "es": "Otra parece un ángel",
+                "fr": "Un autre ressemble à un ange"
+              }
+            },
+            {
+              "text": {
+                "en": "with big wings.",
+                "es": "con grandes alas.",
+                "fr": "aux grandes ailes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A third is called",
+                "es": "Una tercera se llama",
+                "fr": "Un troisième porte le nom de"
+              }
+            },
+            {
+              "text": {
+                "en": "the Christmas Tree Nebula.",
+                "es": "la nebulosa del Árbol de Navidad.",
+                "fr": "nébuleuse de l'Arbre de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The pictures mix light",
+                "es": "Las imágenes combinan la luz",
+                "fr": "Les images combinent la lumière"
+              }
+            },
+            {
+              "text": {
+                "en": "from several telescopes.",
+                "es": "de varios telescopios.",
+                "fr": "de plusieurs télescopes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A neighbourhood in Bogotá, Colombia,",
+                "es": "Un barrio de Bogotá, en Colombia,",
+                "fr": "Un quartier de Bogotá, en Colombie,"
+              }
+            },
+            {
+              "text": {
+                "en": "has given its streets back to people.",
+                "es": "ha devuelto sus calles a la gente.",
+                "fr": "a rendu ses rues aux habitants."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The city used paint and plants",
+                "es": "La ciudad usó pintura y plantas",
+                "fr": "La ville a utilisé de la peinture et des plantes"
+              }
+            },
+            {
+              "text": {
+                "en": "to make space for walking.",
+                "es": "para crear espacio para caminar.",
+                "fr": "pour faire de la place aux piétons."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Cars can no longer drive through it.",
+                "es": "Los coches ya no pueden atravesarlo.",
+                "fr": "Les voitures ne peuvent plus le traverser."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More than 700 people",
+                "es": "Más de 700 personas",
+                "fr": "Plus de 700 personnes"
+              }
+            },
+            {
+              "text": {
+                "en": "helped to plan the changes.",
+                "es": "ayudaron a planear los cambios.",
+                "fr": "ont aidé à préparer les changements."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now cars drive more slowly there.",
+                "es": "Ahora los coches van más despacio allí.",
+                "fr": "Désormais, les voitures y roulent plus lentement."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The city wants 33 neighbourhoods like this",
+                "es": "La ciudad quiere 33 barrios así",
+                "fr": "La ville veut 33 quartiers comme celui-ci"
+              }
+            },
+            {
+              "text": {
+                "en": "by 2035.",
+                "es": "para 2035.",
+                "fr": "d'ici 2035."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Monday.",
+                "es": "Que tengas un buen lunes.",
+                "fr": "Passez un bon lundi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

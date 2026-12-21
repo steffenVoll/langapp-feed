@@ -1,0 +1,524 @@
+{
+  "id": "brief-2026-12-21-standard",
+  "title": {
+    "en": "Good news, 21 December",
+    "es": "Buenas noticias, 21 de diciembre",
+    "fr": "Bonnes nouvelles, 21 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity (Good News Network, 21 December 2026, first reported by ABC News Australia); Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars (Good News Network, 20 December 2026, from images released by NASA's Chandra X-ray Center); How Bogotá Took Back Its Streets With Paint and Plants (Reasons to be Cheerful, 21 December 2026, from figures published by the city of Bogotá and a World Bank case study). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/; https://www.abc.net.au/news/2026-12-08/canberra-man-recycles-one-millionth-container/107474978; https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/; https://chandra.harvard.edu/photo/2026/winter/; https://reasonstobecheerful.world/bogota-barrios-vitales/; https://bogota.gov.co/mi-ciudad/movilidad/administracion-distrital-hizo-entrega-de-primer-barrio-vital-de-bogota; https://documents1.worldbank.org/curated/en/099060123135042769/pdf/P1778510058dd905808852025216be0f230.pdf",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "A man in Canberra recycles a million cans for charity, NASA shares festive pictures of the stars, and a neighbourhood in Bogotá gives its streets back to people.",
+    "es": "Un hombre de Canberra recicla un millón de latas con fines benéficos, la NASA comparte imágenes festivas de las estrellas y un barrio de Bogotá devuelve sus calles a la gente.",
+    "fr": "Un homme de Canberra recycle un million de canettes pour des œuvres caritatives, la NASA partage des images festives des étoiles et un quartier de Bogotá rend ses rues aux habitants."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Monday 21 December.",
+                "es": "del lunes 21 de diciembre.",
+                "fr": "du lundi 21 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Australia, the United States and Colombia.",
+                "es": "de Australia, Estados Unidos y Colombia.",
+                "fr": "venues d'Australie, des États-Unis et de Colombie."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man in Canberra has recycled",
+                "es": "Un hombre de Canberra ha reciclado",
+                "fr": "Un homme de Canberra a recyclé"
+              }
+            },
+            {
+              "text": {
+                "en": "more than a million cans and bottles",
+                "es": "más de un millón de latas y botellas",
+                "fr": "plus d'un million de canettes et de bouteilles"
+              }
+            },
+            {
+              "text": {
+                "en": "for charity.",
+                "es": "con fines benéficos.",
+                "fr": "pour des œuvres caritatives."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ryan Gilligan is autistic and non-verbal,",
+                "es": "Ryan Gilligan es autista, no habla",
+                "fr": "Ryan Gilligan est autiste et non verbal,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he has an intellectual disability.",
+                "es": "y tiene una discapacidad intelectual.",
+                "fr": "et il a une déficience intellectuelle."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2021, his mother, Carinna,",
+                "es": "En 2021, su madre, Carinna,",
+                "fr": "En 2021, sa mère, Carinna,"
+              }
+            },
+            {
+              "text": {
+                "en": "set up a social enterprise called RecycleAbilities,",
+                "es": "creó una empresa social llamada RecycleAbilities,",
+                "fr": "a fondé une entreprise sociale appelée RecycleAbilities,"
+              }
+            },
+            {
+              "text": {
+                "en": "with support from Australia's disability scheme.",
+                "es": "con el apoyo del programa australiano de discapacidad.",
+                "fr": "avec le soutien du programme australien pour le handicap."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today about 70 cafes, restaurants and businesses",
+                "es": "Hoy, unas 70 cafeterías, restaurantes y empresas",
+                "fr": "Aujourd'hui, environ 70 cafés, restaurants et entreprises"
+              }
+            },
+            {
+              "text": {
+                "en": "sort their waste for Ryan.",
+                "es": "separan sus residuos para Ryan.",
+                "fr": "trient leurs déchets pour Ryan."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He collects it on Mondays, Wednesdays and Fridays,",
+                "es": "Los recoge los lunes, miércoles y viernes,",
+                "fr": "Il les ramasse le lundi, le mercredi et le vendredi,"
+              }
+            },
+            {
+              "text": {
+                "en": "working alongside a mentor.",
+                "es": "acompañado de un mentor.",
+                "fr": "aux côtés d'un accompagnateur."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The enterprise now employs other people",
+                "es": "La empresa da trabajo ahora a otras personas",
+                "fr": "L'entreprise emploie désormais d'autres personnes"
+              }
+            },
+            {
+              "text": {
+                "en": "with intellectual disabilities,",
+                "es": "con discapacidad intelectual,",
+                "fr": "ayant une déficience intellectuelle,"
+              }
+            },
+            {
+              "text": {
+                "en": "and it has raised 32,000 Australian dollars.",
+                "es": "y ha recaudado 32.000 dólares australianos.",
+                "fr": "et elle a récolté 32 000 dollars australiens."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "NASA has celebrated the holidays",
+                "es": "La NASA ha celebrado las fiestas",
+                "fr": "La NASA a célébré les fêtes"
+              }
+            },
+            {
+              "text": {
+                "en": "with pictures of stars and gas",
+                "es": "con imágenes de estrellas y gas",
+                "fr": "avec des images d'étoiles et de gaz"
+              }
+            },
+            {
+              "text": {
+                "en": "that look like festive shapes.",
+                "es": "que recuerdan a figuras navideñas.",
+                "fr": "qui évoquent des formes festives."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The images show star-forming regions,",
+                "es": "Las imágenes muestran regiones de formación estelar,",
+                "fr": "Les images montrent des régions de formation d'étoiles,"
+              }
+            },
+            {
+              "text": {
+                "en": "huge clouds where new stars are born.",
+                "es": "enormes nubes donde nacen nuevas estrellas.",
+                "fr": "d'immenses nuages où naissent de nouvelles étoiles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "One region looks like a snow angel,",
+                "es": "Una región parece un ángel en la nieve,",
+                "fr": "Une région ressemble à un ange dans la neige,"
+              }
+            },
+            {
+              "text": {
+                "en": "with wings made of bubbles of hot gas.",
+                "es": "con alas hechas de burbujas de gas caliente.",
+                "fr": "avec des ailes faites de bulles de gaz chaud."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Another, often called the Heart Nebula,",
+                "es": "Otra, conocida a menudo como la nebulosa del Corazón,",
+                "fr": "Une autre, souvent appelée la nébuleuse du Cœur,"
+              }
+            },
+            {
+              "text": {
+                "en": "looks a little like a reindeer",
+                "es": "se parece un poco a un reno",
+                "fr": "ressemble un peu à un renne"
+              }
+            },
+            {
+              "text": {
+                "en": "with its head held high.",
+                "es": "con la cabeza bien alta.",
+                "fr": "qui lève la tête."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The third is known as the Christmas Tree Nebula,",
+                "es": "La tercera es la nebulosa del Árbol de Navidad,",
+                "fr": "La troisième est la nébuleuse de l'Arbre de Noël,"
+              }
+            },
+            {
+              "text": {
+                "en": "shown this year in shades of blue.",
+                "es": "que este año aparece en tonos azules.",
+                "fr": "présentée cette année dans des tons bleus."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The pictures combine X-rays from NASA's Chandra observatory",
+                "es": "Las imágenes combinan rayos X del observatorio Chandra de la NASA",
+                "fr": "Les images associent les rayons X de l'observatoire Chandra de la NASA"
+              }
+            },
+            {
+              "text": {
+                "en": "with light from other telescopes.",
+                "es": "con la luz de otros telescopios.",
+                "fr": "à la lumière d'autres télescopes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A neighbourhood in Bogotá",
+                "es": "Un barrio de Bogotá",
+                "fr": "Un quartier de Bogotá"
+              }
+            },
+            {
+              "text": {
+                "en": "has taken back its streets",
+                "es": "ha recuperado sus calles",
+                "fr": "a repris possession de ses rues"
+              }
+            },
+            {
+              "text": {
+                "en": "with paint and plants.",
+                "es": "con pintura y plantas.",
+                "fr": "avec de la peinture et des plantes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "San Felipe is an artistic district",
+                "es": "San Felipe es un barrio artístico",
+                "fr": "San Felipe est un quartier artistique"
+              }
+            },
+            {
+              "text": {
+                "en": "in the capital of Colombia,",
+                "es": "de la capital de Colombia,",
+                "fr": "de la capitale colombienne,"
+              }
+            },
+            {
+              "text": {
+                "en": "where fast cars used to fill the streets.",
+                "es": "donde antes los coches iban muy rápido.",
+                "fr": "où les voitures roulaient autrefois très vite."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "From 2020, the city tested new ideas",
+                "es": "Desde 2020, la ciudad probó nuevas ideas",
+                "fr": "À partir de 2020, la ville a testé de nouvelles idées"
+              }
+            },
+            {
+              "text": {
+                "en": "using paint, planters and street furniture.",
+                "es": "con pintura, maceteros y mobiliario urbano.",
+                "fr": "avec de la peinture, des jardinières et du mobilier urbain."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Barriers stopped drivers from cutting through,",
+                "es": "Unas barreras impidieron que los coches lo atravesaran,",
+                "fr": "Des barrières ont empêché les voitures de le traverser,"
+              }
+            },
+            {
+              "text": {
+                "en": "while residents could still reach their homes.",
+                "es": "aunque los vecinos podían seguir llegando a casa.",
+                "fr": "tout en laissant les habitants rentrer chez eux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Before the plan was finished,",
+                "es": "Antes de terminar el plan,",
+                "fr": "Avant que le projet ne soit terminé,"
+              }
+            },
+            {
+              "text": {
+                "en": "765 people gave their views",
+                "es": "765 personas dieron su opinión",
+                "fr": "765 personnes ont donné leur avis"
+              }
+            },
+            {
+              "text": {
+                "en": "in surveys and workshops.",
+                "es": "en encuestas y talleres.",
+                "fr": "lors de sondages et d'ateliers."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "When it opened in 2022,",
+                "es": "Cuando se inauguró en 2022,",
+                "fr": "Lors de son inauguration en 2022,"
+              }
+            },
+            {
+              "text": {
+                "en": "it had 30 redesigned junctions",
+                "es": "tenía 30 cruces rediseñados",
+                "fr": "il comptait 30 carrefours réaménagés"
+              }
+            },
+            {
+              "text": {
+                "en": "and new spaces just for walking.",
+                "es": "y nuevos espacios solo para peatones.",
+                "fr": "et de nouveaux espaces réservés aux piétons."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Average speeds on its streets fell",
+                "es": "La velocidad media en sus calles bajó",
+                "fr": "La vitesse moyenne dans ses rues est passée"
+              }
+            },
+            {
+              "text": {
+                "en": "from about 17 to 14 kilometres an hour.",
+                "es": "de unos 17 a 14 kilómetros por hora.",
+                "fr": "d'environ 17 à 14 kilomètres à l'heure."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The city wants 33 neighbourhoods like this",
+                "es": "La ciudad quiere 33 barrios así",
+                "fr": "La ville veut 33 quartiers de ce type"
+              }
+            },
+            {
+              "text": {
+                "en": "by 2035.",
+                "es": "para 2035.",
+                "fr": "d'ici 2035."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Monday.",
+                "es": "y que tengas un buen lunes.",
+                "fr": "et bon lundi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
