@@ -1,0 +1,528 @@
+{
+  "id": "brief-2026-12-22-standard",
+  "title": {
+    "en": "Good news, 22 December",
+    "es": "Buenas noticias, 22 de diciembre",
+    "fr": "Bonnes nouvelles, 22 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Prague Reproduces Kindergarten Christmas Drawings as Festive Lights, 12 in All (Good News Network, 21 December 2026, first reported by Prague Daily News); Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir (Good News Network, 21 December 2026, from project details published by D3Energy); Barber's Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries (Good News Network, 21 December 2026, from an interview with Francisco Oliveira and a report by the Legislative Assembly of the State of São Paulo). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/; https://www.praguedaily.news/2026/11/26/children-s-drawings-light-up-prague-3-seven-new-christmas-designs-this-year/; https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/; https://d3energy.com/city-of-lima; https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/; https://www.al.sp.gov.br/noticia/?id=506623",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "Children's drawings become Christmas lights in Prague, floating solar panels help to power a water plant in Ohio, and a barber in Brazil makes free hairpieces for children.",
+    "es": "Unos dibujos infantiles se convierten en luces de Navidad en Praga, unos paneles solares flotantes ayudan a alimentar una planta de agua potable en Ohio y un barbero de Brasil hace prótesis capilares gratis para niños.",
+    "fr": "Des dessins d'enfants deviennent des lumières de Noël à Prague, des panneaux solaires flottants aident à alimenter une usine d'eau potable dans l'Ohio et un barbier brésilien fabrique des prothèses capillaires gratuites pour des enfants."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Tuesday 22 December.",
+                "es": "del martes 22 de diciembre.",
+                "fr": "du mardi 22 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from the Czech Republic, the United States and Brazil.",
+                "es": "de la República Checa, Estados Unidos y Brasil.",
+                "fr": "venues de République tchèque, des États-Unis et du Brésil."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Children's drawings have become Christmas lights",
+                "es": "Unos dibujos infantiles se han convertido en luces de Navidad",
+                "fr": "Des dessins d'enfants sont devenus des lumières de Noël"
+              }
+            },
+            {
+              "text": {
+                "en": "in the streets of Prague.",
+                "es": "en las calles de Praga.",
+                "fr": "dans les rues de Prague."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In the city's third district,",
+                "es": "En el tercer distrito de la ciudad,",
+                "fr": "Dans le troisième arrondissement de la ville,"
+              }
+            },
+            {
+              "text": {
+                "en": "twelve glowing decorations",
+                "es": "doce adornos luminosos",
+                "fr": "douze décorations lumineuses"
+              }
+            },
+            {
+              "text": {
+                "en": "now follow pictures",
+                "es": "reproducen ahora dibujos",
+                "fr": "reproduisent désormais des dessins"
+              }
+            },
+            {
+              "text": {
+                "en": "drawn by kindergarten children.",
+                "es": "hechos por niños de escuelas infantiles.",
+                "fr": "réalisés par des enfants de maternelle."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Five went up last year,",
+                "es": "Cinco se colocaron el año pasado",
+                "fr": "Cinq ont été installées l'an dernier,"
+              }
+            },
+            {
+              "text": {
+                "en": "and seven new ones",
+                "es": "y siete nuevos",
+                "fr": "et sept nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "have joined them this year.",
+                "es": "se les han unido este año.",
+                "fr": "les ont rejointes cette année."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each new design",
+                "es": "Cada diseño nuevo",
+                "fr": "Chaque nouveau motif"
+              }
+            },
+            {
+              "text": {
+                "en": "comes from a different local kindergarten.",
+                "es": "procede de una escuela infantil distinta del distrito.",
+                "fr": "vient d'une école maternelle différente du quartier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The makers took great care",
+                "es": "Los fabricantes pusieron mucho cuidado",
+                "fr": "Les fabricants ont pris grand soin"
+              }
+            },
+            {
+              "text": {
+                "en": "to stay close to the original drawings.",
+                "es": "en ser fieles a los dibujos originales.",
+                "fr": "de rester fidèles aux dessins originaux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "There is a reindeer, a snowman,",
+                "es": "Hay un reno, un muñeco de nieve,",
+                "fr": "On y voit un renne, un bonhomme de neige,"
+              }
+            },
+            {
+              "text": {
+                "en": "an angel and a star.",
+                "es": "un ángel y una estrella.",
+                "fr": "un ange et une étoile."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Local people also helped",
+                "es": "Los vecinos también ayudaron",
+                "fr": "Les habitants ont aussi aidé"
+              }
+            },
+            {
+              "text": {
+                "en": "to choose the designs online.",
+                "es": "a elegir los diseños por internet.",
+                "fr": "à choisir les motifs en ligne."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The lights hang along two streets,",
+                "es": "Las luces adornan dos calles,",
+                "fr": "Les lumières décorent deux rues,"
+              }
+            },
+            {
+              "text": {
+                "en": "Seifertova and Hartigova,",
+                "es": "Seifertova y Hartigova,",
+                "fr": "Seifertova et Hartigova,"
+              }
+            },
+            {
+              "text": {
+                "en": "and they will stay up until 6 January.",
+                "es": "y seguirán ahí hasta el 6 de enero.",
+                "fr": "et elles resteront en place jusqu'au 6 janvier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Floating solar panels are helping",
+                "es": "Unos paneles solares flotantes ayudan",
+                "fr": "Des panneaux solaires flottants aident"
+              }
+            },
+            {
+              "text": {
+                "en": "to power a water plant in Ohio.",
+                "es": "a alimentar una planta de agua potable en Ohio.",
+                "fr": "à alimenter une usine d'eau potable dans l'Ohio."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They sit on a reservoir in the city of Lima,",
+                "es": "Están sobre un embalse de la ciudad de Lima",
+                "fr": "Ils sont posés sur un réservoir de la ville de Lima,"
+              }
+            },
+            {
+              "text": {
+                "en": "which holds the city's drinking water.",
+                "es": "que guarda el agua potable de la población.",
+                "fr": "qui contient l'eau potable de la commune."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The 3,120 panels were switched on in August.",
+                "es": "Los 3120 paneles se pusieron en marcha en agosto.",
+                "fr": "Les 3 120 panneaux ont été mis en service en août."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Their electricity goes straight",
+                "es": "Su electricidad va directamente",
+                "fr": "Leur électricité va directement"
+              }
+            },
+            {
+              "text": {
+                "en": "to the plant that treats the water.",
+                "es": "a la planta que trata el agua.",
+                "fr": "à l'usine qui traite l'eau."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The project cost about two million dollars,",
+                "es": "El proyecto costó unos dos millones de dólares",
+                "fr": "Le projet a coûté environ deux millions de dollars,"
+              }
+            },
+            {
+              "text": {
+                "en": "and it is expected to save",
+                "es": "y se espera que ahorre",
+                "fr": "et il devrait permettre d'économiser"
+              }
+            },
+            {
+              "text": {
+                "en": "ten million dollars in energy costs.",
+                "es": "diez millones de dólares en energía.",
+                "fr": "dix millions de dollars d'énergie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The panels help the reservoir too,",
+                "es": "Los paneles también ayudan al embalse,",
+                "fr": "Les panneaux aident aussi le réservoir,"
+              }
+            },
+            {
+              "text": {
+                "en": "because less water evaporates",
+                "es": "porque se evapora menos agua",
+                "fr": "car l'eau s'évapore moins"
+              }
+            },
+            {
+              "text": {
+                "en": "and the temperature stays steadier in summer.",
+                "es": "y la temperatura es más estable en verano.",
+                "fr": "et la température reste plus stable en été."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A barber in Brazil has given",
+                "es": "Un barbero de Brasil ha devuelto",
+                "fr": "Un barbier au Brésil a redonné"
+              }
+            },
+            {
+              "text": {
+                "en": "new confidence to more than 200 children.",
+                "es": "la confianza a más de 200 niños.",
+                "fr": "confiance à plus de 200 enfants."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Francisco Oliveira runs a hair studio",
+                "es": "Francisco Oliveira tiene una peluquería",
+                "fr": "Francisco Oliveira tient un salon de coiffure"
+              }
+            },
+            {
+              "text": {
+                "en": "in the state of São Paulo.",
+                "es": "en el estado de São Paulo.",
+                "fr": "dans l'État de São Paulo."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He makes hairpieces for children",
+                "es": "Hace prótesis capilares para niños",
+                "fr": "Il fabrique des prothèses capillaires pour des enfants"
+              }
+            },
+            {
+              "text": {
+                "en": "who have lost their hair",
+                "es": "que han perdido el pelo",
+                "fr": "qui ont perdu leurs cheveux"
+              }
+            },
+            {
+              "text": {
+                "en": "after burns, accidents or illness.",
+                "es": "por quemaduras, accidentes o enfermedades.",
+                "fr": "après des brûlures, des accidents ou une maladie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each one is made to the child's exact measurements,",
+                "es": "Cada una se hace a la medida exacta del niño,",
+                "fr": "Chacune est faite aux mesures exactes de l'enfant,"
+              }
+            },
+            {
+              "text": {
+                "en": "using human hair and very fine silicone.",
+                "es": "con cabello humano y silicona muy fina.",
+                "fr": "avec des cheveux humains et du silicone très fin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A hairpiece costs about 1,000 dollars to make,",
+                "es": "Hacer una prótesis cuesta unos 1000 dólares,",
+                "fr": "Une prothèse coûte environ 1 000 dollars à fabriquer,"
+              }
+            },
+            {
+              "text": {
+                "en": "but families pay nothing,",
+                "es": "pero las familias no pagan nada,",
+                "fr": "mais les familles ne paient rien,"
+              }
+            },
+            {
+              "text": {
+                "en": "because Francisco covers the cost himself.",
+                "es": "porque Francisco cubre el gasto de su bolsillo.",
+                "fr": "car Francisco prend lui-même les frais en charge."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In December 2025,",
+                "es": "En diciembre de 2025,",
+                "fr": "En décembre 2025,"
+              }
+            },
+            {
+              "text": {
+                "en": "the state parliament gave him a medal of honour.",
+                "es": "el parlamento del estado le entregó una medalla de honor.",
+                "fr": "le parlement de l'État lui a remis une médaille d'honneur."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He has helped about 60 more children since then,",
+                "es": "Desde entonces ha ayudado a unos 60 niños más,",
+                "fr": "Depuis, il a aidé une soixantaine d'autres enfants,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he has no plans to stop.",
+                "es": "y no piensa parar.",
+                "fr": "et il ne compte pas s'arrêter."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Tuesday.",
+                "es": "y que tengas un buen martes.",
+                "fr": "et bon mardi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
