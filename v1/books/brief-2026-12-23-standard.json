@@ -1,0 +1,524 @@
+{
+  "id": "brief-2026-12-23-standard",
+  "title": {
+    "en": "Good news, 23 December",
+    "es": "Buenas noticias, 23 de diciembre",
+    "fr": "Bonnes nouvelles, 23 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Largest Wind Farm in the World Starts Powering 1 Million UK Homes (Good News Network, 23 December 2026, first reported by The National); Ancient Forests Swallowed by the Ocean Have Become 'Peat Reefs' Teeming with Marine Life (Good News Network, 22 December 2026, from the Bazaruto Center for Scientific Studies and a paper in Scientific Reports); Singing Amazon Driver Receives More than $5,000 After Viral Video (Good News Network, 21 December 2026, from reports by Atlanta News First, CBS News Atlanta and FOX 5 Atlanta). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/; https://www.thenationalnews.com/business/energy/2026/12/16/masdar-and-scottishpower-start-producing-wind-energy-at-uk-mega-project/; https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/; https://bcssmz.org/ancient-peat-reefs-mozambique/; https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "A huge wind farm starts making power in the UK, ancient forests under the sea are full of life in Mozambique, and a singing delivery driver gets a Christmas surprise.",
+    "es": "Un enorme parque eólico empieza a producir electricidad en el Reino Unido, unos bosques antiguos bajo el mar están llenos de vida en Mozambique y un repartidor que canta recibe una sorpresa de Navidad.",
+    "fr": "Un immense parc éolien commence à produire de l'électricité au Royaume-Uni, d'anciennes forêts sous la mer sont pleines de vie au Mozambique et un livreur qui chante reçoit une surprise de Noël."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Wednesday 23 December.",
+                "es": "del miércoles 23 de diciembre.",
+                "fr": "du mercredi 23 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from the United Kingdom, Mozambique and the United States.",
+                "es": "del Reino Unido, Mozambique y Estados Unidos.",
+                "fr": "venues du Royaume-Uni, du Mozambique et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A huge offshore wind farm",
+                "es": "Un enorme parque eólico marino",
+                "fr": "Un immense parc éolien en mer"
+              }
+            },
+            {
+              "text": {
+                "en": "has started producing electricity",
+                "es": "ha empezado a producir electricidad",
+                "fr": "a commencé à produire de l'électricité"
+              }
+            },
+            {
+              "text": {
+                "en": "in the United Kingdom.",
+                "es": "en el Reino Unido.",
+                "fr": "au Royaume-Uni."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is called East Anglia Three,",
+                "es": "Se llama East Anglia Three",
+                "fr": "Il s'appelle East Anglia Three,"
+              }
+            },
+            {
+              "text": {
+                "en": "and it is one of the biggest in the world.",
+                "es": "y es uno de los más grandes del mundo.",
+                "fr": "et c'est l'un des plus grands du monde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Eighty-five turbines are already running,",
+                "es": "Ya funcionan ochenta y cinco turbinas",
+                "fr": "Quatre-vingt-cinq éoliennes tournent déjà,"
+              }
+            },
+            {
+              "text": {
+                "en": "and ten more will follow.",
+                "es": "y se sumarán otras diez.",
+                "fr": "et dix autres vont suivre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Together, they will be able to power",
+                "es": "Juntas podrán abastecer",
+                "fr": "Ensemble, elles pourront alimenter"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 1.3 million homes.",
+                "es": "a más de 1,3 millones de hogares.",
+                "fr": "plus de 1,3 million de foyers."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The project costs about four billion pounds,",
+                "es": "El proyecto cuesta unos cuatro mil millones de libras",
+                "fr": "Le projet coûte environ quatre milliards de livres,"
+              }
+            },
+            {
+              "text": {
+                "en": "and two companies share it:",
+                "es": "y lo comparten dos empresas:",
+                "fr": "et deux entreprises se le partagent:"
+              }
+            },
+            {
+              "text": {
+                "en": "ScottishPower Renewables,",
+                "es": "ScottishPower Renewables",
+                "fr": "ScottishPower Renewables"
+              }
+            },
+            {
+              "text": {
+                "en": "and Masdar from Abu Dhabi.",
+                "es": "y Masdar, de Abu Dabi.",
+                "fr": "et Masdar, d'Abou Dhabi."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "During construction,",
+                "es": "Durante la construcción,",
+                "fr": "Pendant la construction,"
+              }
+            },
+            {
+              "text": {
+                "en": "it has supported more than 2,000 jobs.",
+                "es": "ha dado trabajo a más de 2000 personas.",
+                "fr": "il a fait travailler plus de 2 000 personnes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ancient forests beneath the sea",
+                "es": "Unos bosques antiguos bajo el mar",
+                "fr": "D'anciennes forêts sous la mer"
+              }
+            },
+            {
+              "text": {
+                "en": "have become a home for marine life",
+                "es": "se han convertido en un hogar para la vida marina",
+                "fr": "sont devenues un refuge pour la vie marine"
+              }
+            },
+            {
+              "text": {
+                "en": "in Mozambique.",
+                "es": "en Mozambique.",
+                "fr": "au Mozambique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They once grew along the coast,",
+                "es": "Hace mucho crecían junto a la costa,",
+                "fr": "Elles poussaient autrefois le long de la côte,"
+              }
+            },
+            {
+              "text": {
+                "en": "but the water rose",
+                "es": "pero el agua subió",
+                "fr": "mais l'eau est montée"
+              }
+            },
+            {
+              "text": {
+                "en": "and covered them.",
+                "es": "y los cubrió.",
+                "fr": "et les a recouvertes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "What remains is peat,",
+                "es": "Lo que queda es turba,",
+                "fr": "Il en reste de la tourbe,"
+              }
+            },
+            {
+              "text": {
+                "en": "a dark soil made from old plants.",
+                "es": "un suelo oscuro formado por plantas antiguas.",
+                "fr": "un sol sombre formé de plantes anciennes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Researchers studied three of these peat reefs",
+                "es": "Un equipo científico estudió tres de estos arrecifes de turba",
+                "fr": "Des chercheurs ont étudié trois de ces récifs de tourbe"
+              }
+            },
+            {
+              "text": {
+                "en": "and compared them with a coral reef nearby.",
+                "es": "y los comparó con un arrecife de coral cercano.",
+                "fr": "et les ont comparés à un récif corallien voisin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each one was home",
+                "es": "Cada uno albergaba",
+                "fr": "Chacun abritait"
+              }
+            },
+            {
+              "text": {
+                "en": "to between 26 and 36 species of small fish,",
+                "es": "entre 26 y 36 especies de peces pequeños,",
+                "fr": "entre 26 et 36 espèces de petits poissons,"
+              }
+            },
+            {
+              "text": {
+                "en": "a variety similar to the coral reef.",
+                "es": "una variedad similar a la del arrecife de coral.",
+                "fr": "une diversité comparable à celle du récif corallien."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Young fish hide there from predators,",
+                "es": "Los peces jóvenes se esconden allí de los depredadores,",
+                "fr": "Les jeunes poissons s'y cachent des prédateurs,"
+              }
+            },
+            {
+              "text": {
+                "en": "and sharks, rays and turtles visit too.",
+                "es": "y también acuden tiburones, rayas y tortugas.",
+                "fr": "et des requins, des raies et des tortues y passent aussi."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The team believes similar places",
+                "es": "El equipo cree que lugares parecidos",
+                "fr": "L'équipe pense que des lieux semblables"
+              }
+            },
+            {
+              "text": {
+                "en": "may be waiting to be found",
+                "es": "podrían estar aún por descubrir",
+                "fr": "restent peut-être à découvrir"
+              }
+            },
+            {
+              "text": {
+                "en": "in other parts of the world.",
+                "es": "en otras partes del mundo.",
+                "fr": "dans d'autres régions du monde."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A delivery driver who sang on a doorstep",
+                "es": "Un repartidor que cantó ante una puerta",
+                "fr": "Un livreur qui a chanté devant une porte"
+              }
+            },
+            {
+              "text": {
+                "en": "has received a big Christmas surprise.",
+                "es": "ha recibido una gran sorpresa de Navidad.",
+                "fr": "a reçu une belle surprise de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The Dunn family, from Canton in Georgia,",
+                "es": "La familia Dunn, de Canton, en Georgia,",
+                "fr": "La famille Dunn, de Canton, en Géorgie,"
+              }
+            },
+            {
+              "text": {
+                "en": "left snacks on their porch for drivers,",
+                "es": "dejó algo de picar en el porche para los repartidores,",
+                "fr": "a laissé de quoi grignoter sous son porche pour les livreurs,"
+              }
+            },
+            {
+              "text": {
+                "en": "with a sign inviting them",
+                "es": "con un cartel que los invitaba",
+                "fr": "avec une pancarte qui les invitait"
+              }
+            },
+            {
+              "text": {
+                "en": "to sing or dance for the camera.",
+                "es": "a cantar o bailar para la cámara.",
+                "fr": "à chanter ou à danser devant la caméra."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Amos Jackson accepted the challenge",
+                "es": "Amos Jackson aceptó el reto",
+                "fr": "Amos Jackson a relevé le défi"
+              }
+            },
+            {
+              "text": {
+                "en": "and sang a classic Christmas song.",
+                "es": "y cantó un clásico de Navidad.",
+                "fr": "et a chanté un classique de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The family shared the video online",
+                "es": "La familia compartió el vídeo en internet",
+                "fr": "La famille a partagé la vidéo en ligne,"
+              }
+            },
+            {
+              "text": {
+                "en": "because they wanted to find him",
+                "es": "porque quería encontrarlo",
+                "fr": "car elle voulait le retrouver"
+              }
+            },
+            {
+              "text": {
+                "en": "and give him 500 dollars.",
+                "es": "y darle 500 dólares.",
+                "fr": "et lui offrir 500 dollars."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More than 190 people added their own gifts.",
+                "es": "Más de 190 personas añadieron su propia aportación.",
+                "fr": "Plus de 190 personnes ont ajouté leur propre don."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then some friends recognised Amos",
+                "es": "Entonces unos amigos reconocieron a Amos",
+                "fr": "Puis des amis ont reconnu Amos"
+              }
+            },
+            {
+              "text": {
+                "en": "when he brought a parcel to their house.",
+                "es": "cuando llevó un paquete a su casa.",
+                "fr": "quand il a livré un colis chez eux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "On 8 December,",
+                "es": "El 8 de diciembre,",
+                "fr": "Le 8 décembre,"
+              }
+            },
+            {
+              "text": {
+                "en": "the Dunns gave him 5,170 dollars.",
+                "es": "los Dunn le entregaron 5170 dólares.",
+                "fr": "les Dunn lui ont remis 5 170 dollars."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Wednesday.",
+                "es": "y que tengas un buen miércoles.",
+                "fr": "et bon mercredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

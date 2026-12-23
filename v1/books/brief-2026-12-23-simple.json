@@ -1,0 +1,405 @@
+{
+  "id": "brief-2026-12-23-simple",
+  "title": {
+    "en": "Good news, 23 December",
+    "es": "Buenas noticias, 23 de diciembre",
+    "fr": "Bonnes nouvelles, 23 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Largest Wind Farm in the World Starts Powering 1 Million UK Homes (Good News Network, 23 December 2026, first reported by The National); Ancient Forests Swallowed by the Ocean Have Become 'Peat Reefs' Teeming with Marine Life (Good News Network, 22 December 2026, from the Bazaruto Center for Scientific Studies and a paper in Scientific Reports); Singing Amazon Driver Receives More than $5,000 After Viral Video (Good News Network, 21 December 2026, from reports by Atlanta News First, CBS News Atlanta and FOX 5 Atlanta). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/; https://www.thenationalnews.com/business/energy/2026/12/16/masdar-and-scottishpower-start-producing-wind-energy-at-uk-mega-project/; https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/; https://bcssmz.org/ancient-peat-reefs-mozambique/; https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "A huge wind farm starts making power in the UK, ancient forests under the sea are full of life in Mozambique, and a singing delivery driver gets a Christmas surprise.",
+    "es": "Un enorme parque eólico empieza a producir electricidad en el Reino Unido, unos bosques antiguos bajo el mar están llenos de vida en Mozambique y un repartidor que canta recibe una sorpresa de Navidad.",
+    "fr": "Un immense parc éolien commence à produire de l'électricité au Royaume-Uni, d'anciennes forêts sous la mer sont pleines de vie au Mozambique et un livreur qui chante reçoit une surprise de Noël."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Wednesday 23 December.",
+                "es": "del miércoles 23 de diciembre.",
+                "fr": "du mercredi 23 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A huge new wind farm",
+                "es": "Un nuevo y enorme parque eólico",
+                "fr": "Un nouveau parc éolien géant"
+              }
+            },
+            {
+              "text": {
+                "en": "is making power in the UK.",
+                "es": "ya produce electricidad en el Reino Unido.",
+                "fr": "produit de l'électricité au Royaume-Uni."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is called East Anglia Three.",
+                "es": "Se llama East Anglia Three.",
+                "fr": "Il s'appelle East Anglia Three."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It stands in the sea,",
+                "es": "Está en el mar,",
+                "fr": "Il se trouve en mer,"
+              }
+            },
+            {
+              "text": {
+                "en": "off the coast.",
+                "es": "frente a la costa.",
+                "fr": "au large des côtes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Eighty-five turbines are already working.",
+                "es": "Ya funcionan ochenta y cinco turbinas.",
+                "fr": "Quatre-vingt-cinq éoliennes tournent déjà."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ten more will join them.",
+                "es": "Se les unirán diez más.",
+                "fr": "Dix autres vont les rejoindre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "When it is finished,",
+                "es": "Cuando esté terminado,",
+                "fr": "Une fois terminé,"
+              }
+            },
+            {
+              "text": {
+                "en": "it can power over a million homes.",
+                "es": "podrá dar luz a más de un millón de hogares.",
+                "fr": "il pourra alimenter plus d'un million de foyers."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The project has also supported",
+                "es": "El proyecto también ha dado trabajo",
+                "fr": "Le projet a aussi fait travailler"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 2,000 jobs.",
+                "es": "a más de 2000 personas.",
+                "fr": "plus de 2 000 personnes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ancient forests under the sea",
+                "es": "Unos bosques antiguos bajo el mar",
+                "fr": "D'anciennes forêts sous la mer"
+              }
+            },
+            {
+              "text": {
+                "en": "are now full of life.",
+                "es": "están ahora llenos de vida.",
+                "fr": "sont maintenant pleines de vie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are near the coast of Mozambique.",
+                "es": "Están cerca de la costa de Mozambique.",
+                "fr": "Elles se trouvent près des côtes du Mozambique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The trees grew there",
+                "es": "Los árboles crecieron allí",
+                "fr": "Les arbres ont poussé là"
+              }
+            },
+            {
+              "text": {
+                "en": "thousands of years ago.",
+                "es": "hace miles de años.",
+                "fr": "il y a des milliers d'années."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then the sea rose",
+                "es": "Después, el mar subió",
+                "fr": "Puis la mer est montée"
+              }
+            },
+            {
+              "text": {
+                "en": "and covered the land.",
+                "es": "y cubrió la tierra.",
+                "fr": "et a recouvert la terre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today, the old forest floor",
+                "es": "Hoy, el antiguo suelo del bosque",
+                "fr": "Aujourd'hui, l'ancien sol de la forêt"
+              }
+            },
+            {
+              "text": {
+                "en": "is a home for young fish.",
+                "es": "es un hogar para peces jóvenes.",
+                "fr": "est un abri pour les jeunes poissons."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Sharks and turtles visit too.",
+                "es": "También lo visitan tiburones y tortugas.",
+                "fr": "Des requins et des tortues y passent aussi."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A singing delivery driver",
+                "es": "Un repartidor que canta",
+                "fr": "Un livreur qui chante"
+              }
+            },
+            {
+              "text": {
+                "en": "gets a big Christmas surprise.",
+                "es": "recibe una gran sorpresa de Navidad.",
+                "fr": "reçoit une belle surprise de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Amos Jackson works in Georgia,",
+                "es": "Amos Jackson trabaja en Georgia,",
+                "fr": "Amos Jackson travaille en Géorgie,"
+              }
+            },
+            {
+              "text": {
+                "en": "in the United States.",
+                "es": "en Estados Unidos.",
+                "fr": "aux États-Unis."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "One family left snacks",
+                "es": "Una familia dejó algo de picar",
+                "fr": "Une famille a laissé des choses à grignoter"
+              }
+            },
+            {
+              "text": {
+                "en": "outside their door.",
+                "es": "delante de su puerta.",
+                "fr": "devant sa porte."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A sign asked drivers",
+                "es": "Un cartel pedía a los repartidores",
+                "fr": "Une pancarte demandait aux livreurs"
+              }
+            },
+            {
+              "text": {
+                "en": "to sing or dance.",
+                "es": "que cantaran o bailaran.",
+                "fr": "de chanter ou de danser."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Amos sang a Christmas song,",
+                "es": "Amos cantó una canción de Navidad",
+                "fr": "Amos a chanté une chanson de Noël,"
+              }
+            },
+            {
+              "text": {
+                "en": "and the door camera filmed him.",
+                "es": "y la cámara de la puerta lo grabó.",
+                "fr": "et la caméra de la porte l'a filmé."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "People loved the video",
+                "es": "A la gente le encantó el vídeo",
+                "fr": "Les gens ont adoré la vidéo"
+              }
+            },
+            {
+              "text": {
+                "en": "and gave money.",
+                "es": "y donó dinero.",
+                "fr": "et ont donné de l'argent."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The family gave him",
+                "es": "La familia le entregó",
+                "fr": "La famille lui a remis"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 5,000 dollars.",
+                "es": "más de 5000 dólares.",
+                "fr": "plus de 5 000 dollars."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Wednesday.",
+                "es": "Que tengas un buen miércoles.",
+                "fr": "Passez un bon mercredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
