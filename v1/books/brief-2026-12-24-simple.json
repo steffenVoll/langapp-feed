@@ -1,0 +1,398 @@
+{
+  "id": "brief-2026-12-24-simple",
+  "title": {
+    "en": "Good news, 24 December",
+    "es": "Buenas noticias, 24 de diciembre",
+    "fr": "Bonnes nouvelles, 24 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Man Spent 7 Years Picking up Plastic on Portugal's Coastline: 1.6 Tons and a Million Cigarettes (Good News Network, 23 December 2026, first reported by The Guardian); Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission (Good News Network, 23 December 2026, from PassItOn.com, with reports by Andersen Air Force Base, Stars and Stripes and the Pacific Daily News); Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU (Good News Network, 24 December 2026, first reported by FOX 26 Houston). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/; https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller; https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/; https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "A man finishes a seven-year beach clean-up in Portugal, planes drop Christmas gifts on tiny Pacific islands, and twin brothers in Texas share their first Christmas together at home.",
+    "es": "Un hombre termina siete años de limpieza en las playas de Portugal, unos aviones lanzan regalos de Navidad sobre pequeñas islas del Pacífico y dos hermanos gemelos de Texas pasan su primera Navidad juntos en casa.",
+    "fr": "Un homme achève sept ans de nettoyage des plages au Portugal, des avions larguent des cadeaux de Noël sur de petites îles du Pacifique et des frères jumeaux du Texas passent leur premier Noël ensemble à la maison."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Thursday 24 December.",
+                "es": "del jueves 24 de diciembre.",
+                "fr": "du jeudi 24 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man has cleaned beaches",
+                "es": "Un hombre ha limpiado playas",
+                "fr": "Un homme a nettoyé des plages"
+              }
+            },
+            {
+              "text": {
+                "en": "all around Portugal.",
+                "es": "por todo Portugal.",
+                "fr": "dans tout le Portugal."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "His name is Andreas Noe,",
+                "es": "Se llama Andreas Noe",
+                "fr": "Il s'appelle Andreas Noe,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he comes from Germany.",
+                "es": "y es de Alemania.",
+                "fr": "et il vient d'Allemagne."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He started in 2019.",
+                "es": "Empezó en 2019.",
+                "fr": "Il a commencé en 2019."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He walked along the coast",
+                "es": "Caminó por la costa",
+                "fr": "Il a marché le long de la côte"
+              }
+            },
+            {
+              "text": {
+                "en": "and picked up plastic.",
+                "es": "y recogió plástico.",
+                "fr": "et a ramassé du plastique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Later, he visited the islands too.",
+                "es": "Más tarde visitó también las islas.",
+                "fr": "Plus tard, il est aussi allé sur les îles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Many people came to help him,",
+                "es": "Mucha gente fue a ayudarlo,",
+                "fr": "Beaucoup de gens sont venus l'aider,"
+              }
+            },
+            {
+              "text": {
+                "en": "even schoolchildren.",
+                "es": "incluso escolares.",
+                "fr": "même des écoliers."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now his long journey is over.",
+                "es": "Ahora su largo viaje ha terminado.",
+                "fr": "Maintenant, son long voyage est terminé."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Planes have dropped Christmas gifts",
+                "es": "Unos aviones han lanzado regalos de Navidad",
+                "fr": "Des avions ont largué des cadeaux de Noël"
+              }
+            },
+            {
+              "text": {
+                "en": "on 63 small islands.",
+                "es": "sobre 63 islas pequeñas.",
+                "fr": "sur 63 petites îles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The islands are in the Pacific Ocean,",
+                "es": "Las islas están en el océano Pacífico,",
+                "fr": "Ces îles se trouvent dans l'océan Pacifique,"
+              }
+            },
+            {
+              "text": {
+                "en": "far from each other.",
+                "es": "lejos unas de otras.",
+                "fr": "loin les unes des autres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The boxes fall slowly,",
+                "es": "Las cajas caen despacio,",
+                "fr": "Les colis descendent lentement,"
+              }
+            },
+            {
+              "text": {
+                "en": "with parachutes.",
+                "es": "con paracaídas.",
+                "fr": "en parachute."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Inside, there are toys, books,",
+                "es": "Dentro hay juguetes, libros,",
+                "fr": "À l'intérieur, il y a des jouets, des livres,"
+              }
+            },
+            {
+              "text": {
+                "en": "clothes and rice.",
+                "es": "ropa y arroz.",
+                "fr": "des vêtements et du riz."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This tradition began in 1952.",
+                "es": "Esta tradición empezó en 1952.",
+                "fr": "Cette tradition a commencé en 1952."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This year, there were 300 boxes,",
+                "es": "Este año hubo 300 cajas,",
+                "fr": "Cette année, il y avait 300 colis,"
+              }
+            },
+            {
+              "text": {
+                "en": "more than ever before.",
+                "es": "más que nunca.",
+                "fr": "plus que jamais."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Twin brothers are sharing",
+                "es": "Dos hermanos gemelos pasan",
+                "fr": "Des frères jumeaux passent"
+              }
+            },
+            {
+              "text": {
+                "en": "their first Christmas together at home.",
+                "es": "su primera Navidad juntos en casa.",
+                "fr": "leur premier Noël ensemble à la maison."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Case and Cooper live in Texas,",
+                "es": "Case y Cooper viven en Texas,",
+                "fr": "Case et Cooper vivent au Texas,"
+              }
+            },
+            {
+              "text": {
+                "en": "in the United States.",
+                "es": "en Estados Unidos.",
+                "fr": "aux États-Unis."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They were born four months early",
+                "es": "Nacieron cuatro meses antes de tiempo",
+                "fr": "Ils sont nés quatre mois trop tôt"
+              }
+            },
+            {
+              "text": {
+                "en": "and were very small.",
+                "es": "y eran muy pequeños.",
+                "fr": "et étaient tout petits."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Case went home after seven months.",
+                "es": "Case se fue a casa a los siete meses.",
+                "fr": "Case est rentré après sept mois."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Cooper stayed in hospital",
+                "es": "Cooper estuvo en el hospital",
+                "fr": "Cooper est resté à l'hôpital"
+              }
+            },
+            {
+              "text": {
+                "en": "for 509 days.",
+                "es": "509 días.",
+                "fr": "pendant 509 jours."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now Case can walk,",
+                "es": "Ahora Case ya camina",
+                "fr": "Maintenant, Case marche,"
+              }
+            },
+            {
+              "text": {
+                "en": "and Cooper can sit up.",
+                "es": "y Cooper se sienta solo.",
+                "fr": "et Cooper tient assis tout seul."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "On Sunday, they will be two.",
+                "es": "El domingo cumplirán dos años.",
+                "fr": "Dimanche, ils auront deux ans."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Thursday.",
+                "es": "Que tengas un buen jueves.",
+                "fr": "Passez un bon jeudi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

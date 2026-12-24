@@ -1,0 +1,549 @@
+{
+  "id": "brief-2026-12-24-standard",
+  "title": {
+    "en": "Good news, 24 December",
+    "es": "Buenas noticias, 24 de diciembre",
+    "fr": "Bonnes nouvelles, 24 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Man Spent 7 Years Picking up Plastic on Portugal's Coastline: 1.6 Tons and a Million Cigarettes (Good News Network, 23 December 2026, first reported by The Guardian); Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission (Good News Network, 23 December 2026, from PassItOn.com, with reports by Andersen Air Force Base, Stars and Stripes and the Pacific Daily News); Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU (Good News Network, 24 December 2026, first reported by FOX 26 Houston). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/; https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller; https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/; https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "A man finishes a seven-year beach clean-up in Portugal, planes drop Christmas gifts on tiny Pacific islands, and twin brothers in Texas share their first Christmas together at home.",
+    "es": "Un hombre termina siete años de limpieza en las playas de Portugal, unos aviones lanzan regalos de Navidad sobre pequeñas islas del Pacífico y dos hermanos gemelos de Texas pasan su primera Navidad juntos en casa.",
+    "fr": "Un homme achève sept ans de nettoyage des plages au Portugal, des avions larguent des cadeaux de Noël sur de petites îles du Pacifique et des frères jumeaux du Texas passent leur premier Noël ensemble à la maison."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Thursday 24 December.",
+                "es": "del jueves 24 de diciembre.",
+                "fr": "du jeudi 24 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Portugal, Micronesia and the United States.",
+                "es": "de Portugal, Micronesia y Estados Unidos.",
+                "fr": "venues du Portugal, de Micronésie et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man has finished",
+                "es": "Un hombre ha terminado",
+                "fr": "Un homme a terminé"
+              }
+            },
+            {
+              "text": {
+                "en": "a seven-year clean-up",
+                "es": "siete años de limpieza",
+                "fr": "sept ans de nettoyage"
+              }
+            },
+            {
+              "text": {
+                "en": "of Portugal's beaches.",
+                "es": "en las playas de Portugal.",
+                "fr": "sur les plages du Portugal."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Andreas Noe, who is from Germany,",
+                "es": "Andreas Noe, que es de Alemania,",
+                "fr": "Andreas Noe, originaire d'Allemagne,"
+              }
+            },
+            {
+              "text": {
+                "en": "is known as the Trash Traveller.",
+                "es": "es conocido como «el viajero de la basura».",
+                "fr": "est surnommé «le voyageur des déchets»."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2019, he walked",
+                "es": "En 2019 recorrió a pie",
+                "fr": "En 2019, il a parcouru à pied"
+              }
+            },
+            {
+              "text": {
+                "en": "about 1,150 kilometres along the mainland coast,",
+                "es": "unos 1150 kilómetros por la costa continental,",
+                "fr": "environ 1 150 kilomètres le long de la côte continentale,"
+              }
+            },
+            {
+              "text": {
+                "en": "collecting rubbish on the way.",
+                "es": "recogiendo basura por el camino.",
+                "fr": "en ramassant des déchets en chemin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "After that, he continued",
+                "es": "Después continuó",
+                "fr": "Ensuite, il a continué"
+              }
+            },
+            {
+              "text": {
+                "en": "through Madeira, Porto Santo",
+                "es": "por Madeira, Porto Santo",
+                "fr": "à Madère, à Porto Santo"
+              }
+            },
+            {
+              "text": {
+                "en": "and nine islands of the Azores.",
+                "es": "y nueve islas de las Azores.",
+                "fr": "et sur neuf îles des Açores."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Schoolchildren, researchers and local people",
+                "es": "Escolares, investigadores y vecinos",
+                "fr": "Des écoliers, des chercheurs et des habitants"
+              }
+            },
+            {
+              "text": {
+                "en": "joined him on the beaches.",
+                "es": "se unieron a él en las playas.",
+                "fr": "l'ont rejoint sur les plages."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He estimates that he picked up",
+                "es": "Calcula que recogió",
+                "fr": "Il estime avoir ramassé"
+              }
+            },
+            {
+              "text": {
+                "en": "1.6 tonnes of plastic",
+                "es": "1,6 toneladas de plástico",
+                "fr": "1,6 tonne de plastique"
+              }
+            },
+            {
+              "text": {
+                "en": "and more than a million cigarette ends.",
+                "es": "y más de un millón de colillas.",
+                "fr": "et plus d'un million de mégots."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now he shares what he learned",
+                "es": "Ahora comparte lo que aprendió",
+                "fr": "Il partage maintenant ce qu'il a appris"
+              }
+            },
+            {
+              "text": {
+                "en": "in schools and companies.",
+                "es": "en colegios y empresas.",
+                "fr": "dans des écoles et des entreprises."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Planes have delivered Christmas gifts",
+                "es": "Unos aviones han llevado regalos de Navidad",
+                "fr": "Des avions ont livré des cadeaux de Noël"
+              }
+            },
+            {
+              "text": {
+                "en": "to 63 remote Pacific islands.",
+                "es": "a 63 islas remotas del Pacífico.",
+                "fr": "à 63 îles isolées du Pacifique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The mission is called Operation Christmas Drop,",
+                "es": "La misión se llama Operation Christmas Drop",
+                "fr": "La mission s'appelle Operation Christmas Drop,"
+              }
+            },
+            {
+              "text": {
+                "en": "and it leaves from the island of Guam.",
+                "es": "y sale de la isla de Guam.",
+                "fr": "et elle part de l'île de Guam."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It began in 1952,",
+                "es": "Empezó en 1952,",
+                "fr": "Elle a commencé en 1952,"
+              }
+            },
+            {
+              "text": {
+                "en": "when a plane's crew saw islanders waving",
+                "es": "cuando la tripulación de un avión vio a unos isleños saludando",
+                "fr": "quand l'équipage d'un avion a vu des insulaires lui faire signe"
+              }
+            },
+            {
+              "text": {
+                "en": "and dropped some supplies by parachute.",
+                "es": "y les lanzó provisiones en paracaídas.",
+                "fr": "et leur a largué des provisions en parachute."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This year's crews dropped 300 boxes,",
+                "es": "Este año, las tripulaciones lanzaron 300 cajas,",
+                "fr": "Cette année, les équipages ont largué 300 colis,"
+              }
+            },
+            {
+              "text": {
+                "en": "which is a new record.",
+                "es": "un nuevo récord.",
+                "fr": "un nouveau record."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each one weighs about 200 kilograms",
+                "es": "Cada una pesa unos 200 kilos",
+                "fr": "Chacun pèse environ 200 kilos"
+              }
+            },
+            {
+              "text": {
+                "en": "and holds things like rice,",
+                "es": "y contiene cosas como arroz,",
+                "fr": "et contient par exemple du riz,"
+              }
+            },
+            {
+              "text": {
+                "en": "fishing line, books and toys.",
+                "es": "hilo de pescar, libros y juguetes.",
+                "fr": "du fil de pêche, des livres et des jouets."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "More than 400 volunteers helped,",
+                "es": "Ayudaron más de 400 voluntarios",
+                "fr": "Plus de 400 bénévoles ont participé,"
+              }
+            },
+            {
+              "text": {
+                "en": "and the gifts reached",
+                "es": "y los regalos llegaron",
+                "fr": "et les cadeaux sont parvenus"
+              }
+            },
+            {
+              "text": {
+                "en": "over 40,000 people.",
+                "es": "a más de 40 000 personas.",
+                "fr": "à plus de 40 000 personnes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Twin brothers in Texas are spending",
+                "es": "Dos hermanos gemelos de Texas pasan",
+                "fr": "Au Texas, des frères jumeaux passent"
+              }
+            },
+            {
+              "text": {
+                "en": "their first Christmas together at home.",
+                "es": "su primera Navidad juntos en casa.",
+                "fr": "leur premier Noël ensemble à la maison."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Case and Cooper Brown were born",
+                "es": "Case y Cooper Brown nacieron",
+                "fr": "Case et Cooper Brown sont nés"
+              }
+            },
+            {
+              "text": {
+                "en": "four months early,",
+                "es": "cuatro meses antes de tiempo,",
+                "fr": "quatre mois trop tôt,"
+              }
+            },
+            {
+              "text": {
+                "en": "in December 2024.",
+                "es": "en diciembre de 2024.",
+                "fr": "en décembre 2024."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each of them weighed",
+                "es": "Cada uno pesaba",
+                "fr": "Chacun pesait"
+              }
+            },
+            {
+              "text": {
+                "en": "only about 700 grams.",
+                "es": "solo unos 700 gramos.",
+                "fr": "seulement 700 grammes environ."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Case went home after seven months,",
+                "es": "Case se fue a casa a los siete meses,",
+                "fr": "Case est rentré après sept mois,"
+              }
+            },
+            {
+              "text": {
+                "en": "but Cooper needed 509 days in hospital.",
+                "es": "pero Cooper necesitó 509 días de hospital.",
+                "fr": "mais Cooper a eu besoin de 509 jours d'hôpital."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The staff gave him a special badge",
+                "es": "El personal le dio una insignia especial",
+                "fr": "Le personnel lui a offert un badge spécial"
+              }
+            },
+            {
+              "text": {
+                "en": "that called him the mayor of the unit.",
+                "es": "que lo nombraba alcalde de la unidad.",
+                "fr": "qui le nommait maire du service."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "When he finally left in May,",
+                "es": "Cuando por fin salió, en mayo,",
+                "fr": "Quand il est enfin sorti, en mai,"
+              }
+            },
+            {
+              "text": {
+                "en": "nurses and doctors lined the corridors",
+                "es": "enfermeras y médicos llenaron los pasillos",
+                "fr": "infirmières et médecins se sont alignés dans les couloirs"
+              }
+            },
+            {
+              "text": {
+                "en": "to celebrate.",
+                "es": "para celebrarlo.",
+                "fr": "pour fêter l'événement."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today, Case is walking,",
+                "es": "Hoy Case ya camina",
+                "fr": "Aujourd'hui, Case marche,"
+              }
+            },
+            {
+              "text": {
+                "en": "and Cooper is getting ready to crawl.",
+                "es": "y Cooper se prepara para gatear.",
+                "fr": "et Cooper se prépare à marcher à quatre pattes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Their big brother Elliott",
+                "es": "Su hermano mayor, Elliott,",
+                "fr": "Leur grand frère Elliott"
+              }
+            },
+            {
+              "text": {
+                "en": "has one more party to look forward to:",
+                "es": "tiene otra fiesta a la vista:",
+                "fr": "a une autre fête en vue:"
+              }
+            },
+            {
+              "text": {
+                "en": "the twins turn two on Sunday.",
+                "es": "los gemelos cumplen dos años el domingo.",
+                "fr": "les jumeaux auront deux ans dimanche."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Thursday.",
+                "es": "y que tengas un buen jueves.",
+                "fr": "et bon jeudi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
