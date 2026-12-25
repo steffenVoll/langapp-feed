@@ -1,0 +1,387 @@
+{
+  "id": "brief-2026-12-25-simple",
+  "title": {
+    "en": "Good news, 25 December",
+    "es": "Buenas noticias, 25 de diciembre",
+    "fr": "Bonnes nouvelles, 25 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River (Good News Network, 24 December 2026, first reported by Mongabay); 'Christmas Miracle' Arrives as Viral Video Helps 81-Year-Old Finally Retire (Good News Network, 25 December 2026, from reports by 7NEWS and news.com.au); 102-Year-Old 'Mimmie' Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren (Good News Network, 23 December 2026, first reported by the Naples Daily News). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/; https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/; https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/; https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "Otters return to the rivers of Seoul, kind strangers help an 81-year-old Australian to retire, and a woman of 102 stitches Christmas ornaments for her great-grandchildren.",
+    "es": "Las nutrias vuelven a los ríos de Seúl, la generosidad de miles de desconocidos ayuda a un australiano de 81 años a jubilarse y una mujer de 102 años borda adornos de Navidad para sus bisnietos.",
+    "fr": "Les loutres reviennent dans les rivières de Séoul, la générosité d'inconnus aide un Australien de 81 ans à prendre sa retraite et une femme de 102 ans brode des décorations de Noël pour ses arrière-petits-enfants."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Friday 25 December.",
+                "es": "del viernes 25 de diciembre.",
+                "fr": "du vendredi 25 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Wild otters are back in Seoul,",
+                "es": "Las nutrias salvajes han vuelto a Seúl,",
+                "fr": "Les loutres sauvages sont de retour à Séoul,"
+              }
+            },
+            {
+              "text": {
+                "en": "the capital of South Korea.",
+                "es": "la capital de Corea del Sur.",
+                "fr": "la capitale de la Corée du Sud."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In the 1980s, they disappeared",
+                "es": "En los años ochenta desaparecieron",
+                "fr": "Dans les années 1980, elles ont disparu"
+              }
+            },
+            {
+              "text": {
+                "en": "because the water was dirty.",
+                "es": "porque el agua estaba sucia.",
+                "fr": "parce que l'eau était sale."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then the city cleaned up its river.",
+                "es": "Luego la ciudad recuperó su río.",
+                "fr": "Puis la ville a redonné vie à son fleuve."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It took away concrete",
+                "es": "Quitó hormigón",
+                "fr": "Elle a enlevé du béton"
+              }
+            },
+            {
+              "text": {
+                "en": "and planted many trees.",
+                "es": "y plantó muchos árboles.",
+                "fr": "et planté beaucoup d'arbres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2016, people saw one otter.",
+                "es": "En 2016 se vio una nutria.",
+                "fr": "En 2016, on a vu une loutre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This year, scientists counted 27.",
+                "es": "Este año, los científicos contaron 27.",
+                "fr": "Cette année, des scientifiques en ont compté 27."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "An Australian man can finally retire",
+                "es": "Un australiano por fin puede jubilarse",
+                "fr": "Un Australien peut enfin prendre sa retraite"
+              }
+            },
+            {
+              "text": {
+                "en": "at the age of 81.",
+                "es": "a los 81 años.",
+                "fr": "à l'âge de 81 ans."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Paul McCarthy cut grass for money",
+                "es": "Paul McCarthy cortaba el césped por dinero",
+                "fr": "Paul McCarthy tondait des pelouses pour gagner sa vie,"
+              }
+            },
+            {
+              "text": {
+                "en": "seven days a week.",
+                "es": "los siete días de la semana.",
+                "fr": "sept jours sur sept."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He often helped neighbours for free.",
+                "es": "A menudo ayudaba gratis a sus vecinos.",
+                "fr": "Souvent, il aidait ses voisins gratuitement."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then many people saw him",
+                "es": "Entonces mucha gente lo vio",
+                "fr": "Puis beaucoup de gens l'ont vu"
+              }
+            },
+            {
+              "text": {
+                "en": "in a video.",
+                "es": "en un vídeo.",
+                "fr": "dans une vidéo."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They sent money",
+                "es": "Enviaron dinero",
+                "fr": "Ils ont envoyé de l'argent"
+              }
+            },
+            {
+              "text": {
+                "en": "from all over the world.",
+                "es": "desde todo el mundo.",
+                "fr": "du monde entier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now Paul can rest",
+                "es": "Ahora Paul puede descansar",
+                "fr": "Maintenant, Paul peut se reposer"
+              }
+            },
+            {
+              "text": {
+                "en": "and take trips with his wife.",
+                "es": "y hacer viajes con su mujer.",
+                "fr": "et voyager avec sa femme."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A woman of 102 has made",
+                "es": "Una mujer de 102 años ha hecho",
+                "fr": "Une femme de 102 ans a fabriqué"
+              }
+            },
+            {
+              "text": {
+                "en": "about 129 Christmas ornaments.",
+                "es": "unos 129 adornos de Navidad.",
+                "fr": "environ 129 décorations de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Her name is Toni Tuttle,",
+                "es": "Se llama Toni Tuttle",
+                "fr": "Elle s'appelle Toni Tuttle,"
+              }
+            },
+            {
+              "text": {
+                "en": "and she has nine great-grandchildren.",
+                "es": "y tiene nueve bisnietos.",
+                "fr": "et elle a neuf arrière-petits-enfants."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Every December, each child gets",
+                "es": "Cada diciembre, cada uno recibe",
+                "fr": "Chaque année en décembre, chacun reçoit"
+              }
+            },
+            {
+              "text": {
+                "en": "a new ornament.",
+                "es": "un adorno nuevo.",
+                "fr": "une nouvelle décoration."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "She sews them all by hand.",
+                "es": "Los borda todos a mano.",
+                "fr": "Elle les brode toutes à la main."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "There are angels, sleds",
+                "es": "Hay ángeles, trineos",
+                "fr": "Il y a des anges, des traîneaux"
+              }
+            },
+            {
+              "text": {
+                "en": "and even a giraffe.",
+                "es": "y hasta una jirafa.",
+                "fr": "et même une girafe."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Some days, she sews",
+                "es": "Algunos días borda",
+                "fr": "Certains jours, elle brode"
+              }
+            },
+            {
+              "text": {
+                "en": "for seven hours.",
+                "es": "siete horas.",
+                "fr": "pendant sept heures."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "She is already working",
+                "es": "Ya está trabajando",
+                "fr": "Elle travaille déjà"
+              }
+            },
+            {
+              "text": {
+                "en": "on next year's gifts.",
+                "es": "en los regalos del año que viene.",
+                "fr": "sur les cadeaux de l'année prochaine."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Friday.",
+                "es": "Que tengas un buen viernes.",
+                "fr": "Passez un bon vendredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

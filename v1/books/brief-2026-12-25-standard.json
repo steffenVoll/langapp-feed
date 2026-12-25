@@ -1,0 +1,566 @@
+{
+  "id": "brief-2026-12-25-standard",
+  "title": {
+    "en": "Good news, 25 December",
+    "es": "Buenas noticias, 25 de diciembre",
+    "fr": "Bonnes nouvelles, 25 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River (Good News Network, 24 December 2026, first reported by Mongabay); 'Christmas Miracle' Arrives as Viral Video Helps 81-Year-Old Finally Retire (Good News Network, 25 December 2026, from reports by 7NEWS and news.com.au); 102-Year-Old 'Mimmie' Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren (Good News Network, 23 December 2026, first reported by the Naples Daily News). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/; https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/; https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/; https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "Otters return to the rivers of Seoul, kind strangers help an 81-year-old Australian to retire, and a woman of 102 stitches Christmas ornaments for her great-grandchildren.",
+    "es": "Las nutrias vuelven a los ríos de Seúl, la generosidad de miles de desconocidos ayuda a un australiano de 81 años a jubilarse y una mujer de 102 años borda adornos de Navidad para sus bisnietos.",
+    "fr": "Les loutres reviennent dans les rivières de Séoul, la générosité d'inconnus aide un Australien de 81 ans à prendre sa retraite et une femme de 102 ans brode des décorations de Noël pour ses arrière-petits-enfants."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Friday 25 December.",
+                "es": "del viernes 25 de diciembre.",
+                "fr": "du vendredi 25 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from South Korea, Australia and the United States.",
+                "es": "de Corea del Sur, Australia y Estados Unidos.",
+                "fr": "venues de Corée du Sud, d'Australie et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Wild otters have returned",
+                "es": "Las nutrias salvajes han vuelto",
+                "fr": "Les loutres sauvages sont revenues"
+              }
+            },
+            {
+              "text": {
+                "en": "to the rivers of Seoul,",
+                "es": "a los ríos de Seúl,",
+                "fr": "dans les rivières de Séoul,"
+              }
+            },
+            {
+              "text": {
+                "en": "the capital of South Korea.",
+                "es": "la capital de Corea del Sur.",
+                "fr": "la capitale de la Corée du Sud."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They disappeared from the city in the 1980s,",
+                "es": "Desaparecieron de la ciudad en los años ochenta,",
+                "fr": "Elles avaient disparu de la ville dans les années 1980,"
+              }
+            },
+            {
+              "text": {
+                "en": "after years of pollution",
+                "es": "tras años de contaminación",
+                "fr": "après des années de pollution"
+              }
+            },
+            {
+              "text": {
+                "en": "and lost habitat.",
+                "es": "y de pérdida de hábitat.",
+                "fr": "et de destruction de leur habitat."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 1997, Seoul began to restore",
+                "es": "En 1997, Seúl empezó a restaurar",
+                "fr": "En 1997, Séoul a commencé à restaurer"
+              }
+            },
+            {
+              "text": {
+                "en": "the banks of the Han River.",
+                "es": "las orillas del río Han.",
+                "fr": "les rives du fleuve Han."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A landfill was turned into parks,",
+                "es": "Un vertedero se convirtió en parques",
+                "fr": "Une décharge est devenue un ensemble de parcs,"
+              }
+            },
+            {
+              "text": {
+                "en": "and concrete banks were replaced",
+                "es": "y las orillas de hormigón se sustituyeron",
+                "fr": "et les berges en béton ont été remplacées"
+              }
+            },
+            {
+              "text": {
+                "en": "with soil, sand and plants.",
+                "es": "por tierra, arena y plantas.",
+                "fr": "par de la terre, du sable et des plantes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today, 3.7 million trees",
+                "es": "Hoy, 3,7 millones de árboles",
+                "fr": "Aujourd'hui, 3,7 millions d'arbres"
+              }
+            },
+            {
+              "text": {
+                "en": "grow along the water.",
+                "es": "crecen junto al agua.",
+                "fr": "poussent au bord de l'eau."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2016, a single otter was seen.",
+                "es": "En 2016 se vio una sola nutria.",
+                "fr": "En 2016, une seule loutre a été aperçue."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This year, researchers studied droppings",
+                "es": "Este año, unos investigadores estudiaron excrementos",
+                "fr": "Cette année, des chercheurs ont étudié des crottes"
+              }
+            },
+            {
+              "text": {
+                "en": "found near the river and its streams,",
+                "es": "hallados cerca del río y sus arroyos",
+                "fr": "trouvées près du fleuve et de ses ruisseaux,"
+              }
+            },
+            {
+              "text": {
+                "en": "and they counted 27 otters.",
+                "es": "y contaron 27 nutrias.",
+                "fr": "et ils ont compté 27 loutres."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In Australia, an 81-year-old gardener",
+                "es": "En Australia, un jardinero de 81 años",
+                "fr": "En Australie, un jardinier de 81 ans"
+              }
+            },
+            {
+              "text": {
+                "en": "can finally retire.",
+                "es": "por fin puede jubilarse.",
+                "fr": "peut enfin prendre sa retraite."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Paul McCarthy has mowed lawns",
+                "es": "Paul McCarthy lleva cortando el césped",
+                "fr": "Paul McCarthy tond des pelouses"
+              }
+            },
+            {
+              "text": {
+                "en": "for more than 50 years,",
+                "es": "más de 50 años,",
+                "fr": "depuis plus de 50 ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he was still working",
+                "es": "y seguía trabajando",
+                "fr": "et il travaillait encore"
+              }
+            },
+            {
+              "text": {
+                "en": "seven days a week",
+                "es": "los siete días de la semana",
+                "fr": "sept jours sur sept"
+              }
+            },
+            {
+              "text": {
+                "en": "to support himself and his wife.",
+                "es": "para mantenerse a sí mismo y a su mujer.",
+                "fr": "pour subvenir à leurs besoins, à sa femme et à lui."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Two men who had heard about him",
+                "es": "Dos hombres que habían oído hablar de él",
+                "fr": "Deux hommes qui avaient entendu parler de lui"
+              }
+            },
+            {
+              "text": {
+                "en": "offered him some money,",
+                "es": "le ofrecieron algo de dinero,",
+                "fr": "lui ont proposé un peu d'argent,"
+              }
+            },
+            {
+              "text": {
+                "en": "but he refused it.",
+                "es": "pero él lo rechazó.",
+                "fr": "mais il l'a refusé."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A video of their meeting spread quickly,",
+                "es": "El vídeo del encuentro se difundió rápidamente",
+                "fr": "La vidéo de leur rencontre a vite circulé,"
+              }
+            },
+            {
+              "text": {
+                "en": "and more than 27,000 donations arrived",
+                "es": "y llegaron más de 27 000 donaciones",
+                "fr": "et plus de 27 000 dons sont arrivés"
+              }
+            },
+            {
+              "text": {
+                "en": "from around the world.",
+                "es": "de todo el mundo.",
+                "fr": "du monde entier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The two men surprised Paul",
+                "es": "Los dos hombres sorprendieron a Paul",
+                "fr": "Les deux hommes ont fait la surprise à Paul"
+              }
+            },
+            {
+              "text": {
+                "en": "with a giant cheque",
+                "es": "con un cheque gigante",
+                "fr": "avec un chèque géant"
+              }
+            },
+            {
+              "text": {
+                "en": "while he was mowing",
+                "es": "mientras cortaba el césped",
+                "fr": "pendant qu'il tondait"
+              }
+            },
+            {
+              "text": {
+                "en": "a sick neighbour's lawn for free.",
+                "es": "de un vecino enfermo, sin cobrar.",
+                "fr": "gratuitement la pelouse d'un voisin malade."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He still plans to help",
+                "es": "Aún piensa ayudar",
+                "fr": "Il compte encore aider"
+              }
+            },
+            {
+              "text": {
+                "en": "a few people who need it.",
+                "es": "a algunas personas que lo necesitan.",
+                "fr": "quelques personnes qui en ont besoin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A 102-year-old woman has stitched",
+                "es": "Una mujer de 102 años ha bordado",
+                "fr": "Une femme de 102 ans a brodé"
+              }
+            },
+            {
+              "text": {
+                "en": "about 129 Christmas ornaments",
+                "es": "unos 129 adornos de Navidad",
+                "fr": "environ 129 décorations de Noël"
+              }
+            },
+            {
+              "text": {
+                "en": "for her great-grandchildren.",
+                "es": "para sus bisnietos.",
+                "fr": "pour ses arrière-petits-enfants."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Toni Tuttle's family calls her Mimmie,",
+                "es": "La familia de Toni Tuttle la llama Mimmie,",
+                "fr": "La famille de Toni Tuttle l'appelle Mimmie,"
+              }
+            },
+            {
+              "text": {
+                "en": "and her parcels come from Naples, Florida.",
+                "es": "y sus paquetes llegan desde Naples, en Florida.",
+                "fr": "et ses colis partent de Naples, en Floride."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The tradition began 22 years ago",
+                "es": "La tradición empezó hace 22 años",
+                "fr": "La tradition a commencé il y a 22 ans"
+              }
+            },
+            {
+              "text": {
+                "en": "with her first great-grandchild,",
+                "es": "con su primer bisnieto,",
+                "fr": "avec le premier de ses arrière-petits-enfants,"
+              }
+            },
+            {
+              "text": {
+                "en": "and now there are nine.",
+                "es": "y ahora son nueve.",
+                "fr": "et ils sont maintenant neuf."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each of them receives",
+                "es": "Cada uno de ellos recibe",
+                "fr": "Chacun d'eux reçoit"
+              }
+            },
+            {
+              "text": {
+                "en": "one new ornament every December.",
+                "es": "un adorno nuevo cada diciembre.",
+                "fr": "une nouvelle décoration chaque année en décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The designs change every year,",
+                "es": "Los diseños cambian cada año,",
+                "fr": "Les motifs changent tous les ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Santas and angels to a giraffe.",
+                "es": "desde papás noeles y ángeles hasta una jirafa.",
+                "fr": "avec des pères Noël, des anges et même une girafe."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Toni took up needlepoint",
+                "es": "Toni empezó a bordar",
+                "fr": "Toni s'est mise à la broderie"
+              }
+            },
+            {
+              "text": {
+                "en": "about 70 years ago,",
+                "es": "hace unos 70 años,",
+                "fr": "il y a environ 70 ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "when she decided to stop smoking.",
+                "es": "cuando decidió dejar de fumar.",
+                "fr": "quand elle a décidé d'arrêter de fumer."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Some days she sews",
+                "es": "Algunos días borda",
+                "fr": "Certains jours, elle brode"
+              }
+            },
+            {
+              "text": {
+                "en": "for seven hours or more,",
+                "es": "siete horas o más,",
+                "fr": "pendant sept heures ou plus,"
+              }
+            },
+            {
+              "text": {
+                "en": "and she has already started",
+                "es": "y ya ha empezado",
+                "fr": "et elle a déjà commencé"
+              }
+            },
+            {
+              "text": {
+                "en": "the ornaments for 2027.",
+                "es": "los adornos de 2027.",
+                "fr": "les décorations de 2027."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Friday.",
+                "es": "y que tengas un buen viernes.",
+                "fr": "et bon vendredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
