@@ -1,0 +1,373 @@
+{
+  "id": "brief-2026-12-27-simple",
+  "title": {
+    "en": "Good news, 27 December",
+    "es": "Buenas noticias, 27 de diciembre",
+    "fr": "Bonnes nouvelles, 27 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria (Good News Network, 25 December 2026, from an announcement by the World Health Organization); He Bought a Pool Table After Winning the Lottery, Now He's a World Champion (Good News Network, 26 December 2026, from a report by SWNS); 17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years (Good News Network, 25 December 2026, from reports by WKRC and LINK nky). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/; https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/; https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/; https://local12.com/news/local/always-more-i-could-have-done-nky-teens-drive-donates-over-20000-winter-items; https://linknky.com/culture/2026/12/10/after-a-decade-of-giving-fort-thomas-sock-kid-prepares-for-final-drive",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "Bhutan is declared free of malaria, a lottery winner from England becomes a world champion at pool, and a teenager in Kentucky collects over 20,000 warm items for people in need.",
+    "es": "Bután queda libre de malaria, un inglés que ganó la lotería se proclama campeón del mundo de billar y un adolescente de Kentucky reúne más de 20 000 prendas de abrigo para personas necesitadas.",
+    "fr": "Le Bhoutan est déclaré exempt de paludisme, un Anglais qui avait gagné à la loterie devient champion du monde de billard et un adolescent du Kentucky collecte plus de 20 000 vêtements chauds pour des personnes dans le besoin."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Sunday 27 December.",
+                "es": "del domingo 27 de diciembre.",
+                "fr": "du dimanche 27 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Bhutan is now free of malaria.",
+                "es": "Bután ya está libre de malaria.",
+                "fr": "Le Bhoutan est désormais débarrassé du paludisme."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is a country in the Himalayas.",
+                "es": "Es un país del Himalaya.",
+                "fr": "C'est un pays de l'Himalaya."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 1994, it had",
+                "es": "En 1994 tuvo",
+                "fr": "En 1994, il a compté"
+              }
+            },
+            {
+              "text": {
+                "en": "about 40,000 cases of the illness.",
+                "es": "unos 40 000 casos de la enfermedad.",
+                "fr": "environ 40 000 cas de la maladie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The country worked hard for many years.",
+                "es": "El país trabajó mucho durante años.",
+                "fr": "Le pays a travaillé dur pendant des années."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now, sick people get free treatment",
+                "es": "Ahora los enfermos reciben tratamiento gratis",
+                "fr": "Maintenant, les malades sont soignés gratuitement"
+              }
+            },
+            {
+              "text": {
+                "en": "on the first day.",
+                "es": "desde el primer día.",
+                "fr": "dès le premier jour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then health workers check",
+                "es": "Después, los sanitarios revisan",
+                "fr": "Ensuite, des soignants contrôlent"
+              }
+            },
+            {
+              "text": {
+                "en": "the houses nearby.",
+                "es": "las casas cercanas.",
+                "fr": "les maisons voisines."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A pool player from England",
+                "es": "Un jugador de billar de Inglaterra",
+                "fr": "Un joueur de billard anglais"
+              }
+            },
+            {
+              "text": {
+                "en": "is a world champion.",
+                "es": "es campeón del mundo.",
+                "fr": "est champion du monde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Neil Jones is 62 years old.",
+                "es": "Neil Jones tiene 62 años.",
+                "fr": "Neil Jones a 62 ans."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Sixteen years ago, he won the lottery.",
+                "es": "Hace dieciséis años ganó la lotería.",
+                "fr": "Il y a seize ans, il a gagné à la loterie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "His first big purchase",
+                "es": "Su primera gran compra",
+                "fr": "Son premier gros achat"
+              }
+            },
+            {
+              "text": {
+                "en": "was a pool table.",
+                "es": "fue una mesa de billar.",
+                "fr": "a été une table de billard."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He practised a lot",
+                "es": "Practicó mucho",
+                "fr": "Il s'est beaucoup entraîné"
+              }
+            },
+            {
+              "text": {
+                "en": "and joined the England team.",
+                "es": "y entró en la selección inglesa.",
+                "fr": "et il est entré dans l'équipe d'Angleterre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In October, they played South Africa.",
+                "es": "En octubre jugaron contra Sudáfrica.",
+                "fr": "En octobre, ils ont affronté l'Afrique du Sud."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They started badly, but they won.",
+                "es": "Empezaron mal, pero ganaron.",
+                "fr": "Ils ont mal commencé, mais ils ont gagné."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A teenager has collected",
+                "es": "Un adolescente ha reunido",
+                "fr": "Un adolescent a collecté"
+              }
+            },
+            {
+              "text": {
+                "en": "over 20,000 warm items for people in need.",
+                "es": "más de 20 000 prendas de abrigo para personas necesitadas.",
+                "fr": "plus de 20 000 vêtements chauds pour des personnes dans le besoin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Aiden Silverton lives in Kentucky,",
+                "es": "Aiden Silverton vive en Kentucky,",
+                "fr": "Aiden Silverton vit dans le Kentucky,"
+              }
+            },
+            {
+              "text": {
+                "en": "in the United States.",
+                "es": "en Estados Unidos.",
+                "fr": "aux États-Unis."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "When he was seven,",
+                "es": "Cuando tenía siete años,",
+                "fr": "Quand il avait sept ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "he saw a man",
+                "es": "vio a un hombre",
+                "fr": "il a vu un homme"
+              }
+            },
+            {
+              "text": {
+                "en": "with a hole in his sock.",
+                "es": "con un agujero en el calcetín.",
+                "fr": "avec un trou dans sa chaussette."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Aiden spent his savings on socks",
+                "es": "Aiden gastó sus ahorros en calcetines",
+                "fr": "Aiden a dépensé ses économies en chaussettes"
+              }
+            },
+            {
+              "text": {
+                "en": "to give away.",
+                "es": "para regalarlos.",
+                "fr": "pour les donner."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Every winter, he collected more.",
+                "es": "Cada invierno reunió más.",
+                "fr": "Chaque hiver, il en a collecté d'autres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now he is 17,",
+                "es": "Ahora tiene 17 años",
+                "fr": "Il a maintenant 17 ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "and this was his last collection.",
+                "es": "y esta ha sido su última colecta.",
+                "fr": "et c'était sa dernière collecte."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Sunday.",
+                "es": "Que tengas un buen domingo.",
+                "fr": "Passez un bon dimanche."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

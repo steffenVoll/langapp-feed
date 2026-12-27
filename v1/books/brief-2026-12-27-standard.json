@@ -1,0 +1,559 @@
+{
+  "id": "brief-2026-12-27-standard",
+  "title": {
+    "en": "Good news, 27 December",
+    "es": "Buenas noticias, 27 de diciembre",
+    "fr": "Bonnes nouvelles, 27 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria (Good News Network, 25 December 2026, from an announcement by the World Health Organization); He Bought a Pool Table After Winning the Lottery, Now He's a World Champion (Good News Network, 26 December 2026, from a report by SWNS); 17-Year-Old 'Sock Kid' Collects and Donates More than 20,000 Winter Items Over 10 Years (Good News Network, 25 December 2026, from reports by WKRC and LINK nky). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/; https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/; https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/; https://local12.com/news/local/always-more-i-could-have-done-nky-teens-drive-donates-over-20000-winter-items; https://linknky.com/culture/2026/12/10/after-a-decade-of-giving-fort-thomas-sock-kid-prepares-for-final-drive",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "Bhutan is declared free of malaria, a lottery winner from England becomes a world champion at pool, and a teenager in Kentucky collects over 20,000 warm items for people in need.",
+    "es": "Bután queda libre de malaria, un inglés que ganó la lotería se proclama campeón del mundo de billar y un adolescente de Kentucky reúne más de 20 000 prendas de abrigo para personas necesitadas.",
+    "fr": "Le Bhoutan est déclaré exempt de paludisme, un Anglais qui avait gagné à la loterie devient champion du monde de billard et un adolescent du Kentucky collecte plus de 20 000 vêtements chauds pour des personnes dans le besoin."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Sunday 27 December.",
+                "es": "del domingo 27 de diciembre.",
+                "fr": "du dimanche 27 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Bhutan, England and the United States.",
+                "es": "de Bután, Inglaterra y Estados Unidos.",
+                "fr": "venues du Bhoutan, d'Angleterre et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Bhutan has been declared free of malaria",
+                "es": "Bután ha sido declarado libre de malaria",
+                "fr": "Le Bhoutan a été déclaré exempt de paludisme"
+              }
+            },
+            {
+              "text": {
+                "en": "by the World Health Organization.",
+                "es": "por la Organización Mundial de la Salud.",
+                "fr": "par l'Organisation mondiale de la santé."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The small Himalayan country",
+                "es": "El pequeño país del Himalaya",
+                "fr": "Ce petit pays de l'Himalaya"
+              }
+            },
+            {
+              "text": {
+                "en": "began its fight against the disease in 1964,",
+                "es": "empezó a luchar contra la enfermedad en 1964,",
+                "fr": "a commencé à lutter contre la maladie en 1964,"
+              }
+            },
+            {
+              "text": {
+                "en": "but the early efforts had little effect.",
+                "es": "pero los primeros esfuerzos dieron pocos resultados.",
+                "fr": "mais les premiers efforts ont eu peu d'effet."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 1994, the worst year,",
+                "es": "En 1994, el peor año,",
+                "fr": "En 1994, la pire année,"
+              }
+            },
+            {
+              "text": {
+                "en": "there were about 40,000 cases,",
+                "es": "hubo unos 40 000 casos,",
+                "fr": "on a compté environ 40 000 cas,"
+              }
+            },
+            {
+              "text": {
+                "en": "mostly in the warm south near India.",
+                "es": "sobre todo en el cálido sur, cerca de la India.",
+                "fr": "surtout dans le sud, au climat chaud, près de l'Inde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Bhutan then worked harder,",
+                "es": "Bután redobló entonces sus esfuerzos",
+                "fr": "Le Bhoutan a alors redoublé d'efforts,"
+              }
+            },
+            {
+              "text": {
+                "en": "with help from local communities,",
+                "es": "con la ayuda de las comunidades locales,",
+                "fr": "avec l'aide des communautés locales,"
+              }
+            },
+            {
+              "text": {
+                "en": "and between 2006 and 2012",
+                "es": "y entre 2006 y 2012",
+                "fr": "et entre 2006 et 2012,"
+              }
+            },
+            {
+              "text": {
+                "en": "cases fell by more than 95%.",
+                "es": "los casos bajaron más de un 95 %.",
+                "fr": "le nombre de cas a baissé de plus de 95 %."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today, patients get free treatment",
+                "es": "Hoy, los pacientes reciben tratamiento gratuito",
+                "fr": "Aujourd'hui, les patients sont soignés gratuitement"
+              }
+            },
+            {
+              "text": {
+                "en": "on the day they are diagnosed.",
+                "es": "el mismo día del diagnóstico.",
+                "fr": "le jour même du diagnostic."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Within two days,",
+                "es": "En un plazo de dos días,",
+                "fr": "Dans les deux jours,"
+              }
+            },
+            {
+              "text": {
+                "en": "health workers start checking",
+                "es": "el personal sanitario empieza a revisar",
+                "fr": "le personnel de santé commence à contrôler"
+              }
+            },
+            {
+              "text": {
+                "en": "the homes nearby.",
+                "es": "las casas cercanas.",
+                "fr": "les maisons voisines."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A lottery winner from England",
+                "es": "Un inglés que ganó la lotería",
+                "fr": "Un Anglais qui avait gagné à la loterie"
+              }
+            },
+            {
+              "text": {
+                "en": "has become a world champion at pool.",
+                "es": "se ha proclamado campeón del mundo de billar.",
+                "fr": "est devenu champion du monde de billard."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Neil Jones, 62, lives in Stoke-on-Trent.",
+                "es": "Neil Jones, de 62 años, vive en Stoke-on-Trent.",
+                "fr": "Neil Jones, 62 ans, vit à Stoke-on-Trent."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He had almost no money in his pocket",
+                "es": "Casi no llevaba dinero en el bolsillo",
+                "fr": "Il n'avait presque rien en poche"
+              }
+            },
+            {
+              "text": {
+                "en": "when he won the National Lottery",
+                "es": "cuando ganó la Lotería Nacional británica",
+                "fr": "quand il a gagné à la loterie nationale britannique,"
+              }
+            },
+            {
+              "text": {
+                "en": "16 years ago.",
+                "es": "hace 16 años.",
+                "fr": "il y a 16 ans."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The first big thing he bought",
+                "es": "Lo primero importante que compró",
+                "fr": "Son premier gros achat"
+              }
+            },
+            {
+              "text": {
+                "en": "was a pool table,",
+                "es": "fue una mesa de billar,",
+                "fr": "a été une table de billard,"
+              }
+            },
+            {
+              "text": {
+                "en": "and he now practises",
+                "es": "y ahora practica",
+                "fr": "et il s'entraîne maintenant"
+              }
+            },
+            {
+              "text": {
+                "en": "for ten hours a week.",
+                "es": "diez horas a la semana.",
+                "fr": "dix heures par semaine."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In October, he and his team",
+                "es": "En octubre, él y su equipo",
+                "fr": "En octobre, son équipe et lui"
+              }
+            },
+            {
+              "text": {
+                "en": "faced South Africa",
+                "es": "se enfrentaron a Sudáfrica",
+                "fr": "ont affronté l'Afrique du Sud"
+              }
+            },
+            {
+              "text": {
+                "en": "in the final of the world championships.",
+                "es": "en la final del campeonato del mundo.",
+                "fr": "en finale des championnats du monde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They were losing by seven to three,",
+                "es": "Iban perdiendo por siete a tres,",
+                "fr": "Ils étaient menés sept à trois,"
+              }
+            },
+            {
+              "text": {
+                "en": "but they came back",
+                "es": "pero remontaron",
+                "fr": "mais ils sont revenus au score"
+              }
+            },
+            {
+              "text": {
+                "en": "to win by 13 to 11.",
+                "es": "y ganaron por 13 a 11.",
+                "fr": "et ont gagné 13 à 11."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Neil dedicated his medal to his father.",
+                "es": "Neil dedicó la medalla a su padre.",
+                "fr": "Neil a dédié sa médaille à son père."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A teenager in Kentucky has collected",
+                "es": "Un adolescente de Kentucky ha reunido",
+                "fr": "Un adolescent du Kentucky a collecté"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 20,000 winter items",
+                "es": "más de 20 000 prendas de invierno",
+                "fr": "plus de 20 000 vêtements d'hiver"
+              }
+            },
+            {
+              "text": {
+                "en": "for people in need.",
+                "es": "para personas necesitadas.",
+                "fr": "pour des personnes dans le besoin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Aiden Silverton was seven",
+                "es": "Aiden Silverton tenía siete años",
+                "fr": "Aiden Silverton avait sept ans"
+              }
+            },
+            {
+              "text": {
+                "en": "when he noticed a homeless man",
+                "es": "cuando se fijó en un hombre sin hogar",
+                "fr": "quand il a remarqué un homme sans abri"
+              }
+            },
+            {
+              "text": {
+                "en": "with a hole in his sock.",
+                "es": "con un agujero en el calcetín.",
+                "fr": "avec un trou dans sa chaussette."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He spent his savings of 40 dollars",
+                "es": "Gastó sus ahorros, 40 dólares,",
+                "fr": "Il a dépensé ses économies, 40 dollars,"
+              }
+            },
+            {
+              "text": {
+                "en": "on new socks,",
+                "es": "en calcetines nuevos,",
+                "fr": "en chaussettes neuves,"
+              }
+            },
+            {
+              "text": {
+                "en": "his parents gave the same amount,",
+                "es": "sus padres pusieron la misma cantidad",
+                "fr": "ses parents ont donné la même somme"
+              }
+            },
+            {
+              "text": {
+                "en": "and a collection box went up",
+                "es": "y colocaron una caja de donaciones",
+                "fr": "et une boîte de collecte a été installée"
+              }
+            },
+            {
+              "text": {
+                "en": "on the family's porch.",
+                "es": "en el porche de la familia.",
+                "fr": "sous le porche de la famille."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "That first year,",
+                "es": "Aquel primer año",
+                "fr": "Cette première année,"
+              }
+            },
+            {
+              "text": {
+                "en": "it brought in 396 pairs.",
+                "es": "reunieron 396 pares.",
+                "fr": "elle a permis de réunir 396 paires."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The collection soon included",
+                "es": "La colecta pronto incluyó",
+                "fr": "La collecte s'est vite étendue"
+              }
+            },
+            {
+              "text": {
+                "en": "hats, gloves, scarves and coats,",
+                "es": "gorros, guantes, bufandas y abrigos,",
+                "fr": "aux bonnets, aux gants, aux écharpes et aux manteaux,"
+              }
+            },
+            {
+              "text": {
+                "en": "and gifts arrived from as far away as England.",
+                "es": "y llegaron donaciones hasta de Inglaterra.",
+                "fr": "et des dons sont même arrivés d'Angleterre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Aiden is now 17,",
+                "es": "Aiden tiene ahora 17 años",
+                "fr": "Aiden a maintenant 17 ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "and this tenth collection is his last",
+                "es": "y esta décima colecta es la última",
+                "fr": "et cette dixième collecte est la dernière"
+              }
+            },
+            {
+              "text": {
+                "en": "before he goes to college.",
+                "es": "antes de ir a la universidad.",
+                "fr": "avant son départ pour l'université."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He plans to keep helping others.",
+                "es": "Piensa seguir ayudando a los demás.",
+                "fr": "Il compte continuer à aider les autres."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Sunday.",
+                "es": "y que tengas un buen domingo.",
+                "fr": "et bon dimanche."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
