@@ -1,0 +1,376 @@
+{
+  "id": "brief-2026-12-28-simple",
+  "title": {
+    "en": "Good news, 28 December",
+    "es": "Buenas noticias, 28 de diciembre",
+    "fr": "Bonnes nouvelles, 28 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again (Good News Network, 28 December 2026, first reported by The Guardian); Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles (Good News Network, 27 December 2026, from a press release by the Greek Ministry of Culture); 99-Year-Old WWII Navy Veteran Becomes UCF's Oldest Graduate (Good News Network, 28 December 2026, first reported by Pegasus, the Magazine of UCF). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/; https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/; https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/; https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight; https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5875; https://www.ucf.edu/pegasus/its-never-too-late-99-year-old-wwii-veteran-graduates-from-ucf/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "London looks for ways to uncover its hidden rivers, a huge ancient mosaic is found at Aristotle's school in Greece, and a man of 99 gets his university degree in Florida.",
+    "es": "Londres busca cómo sacar a la luz sus ríos ocultos, aparece un enorme mosaico antiguo en la escuela de Aristóteles en Grecia y un hombre de 99 años consigue su título universitario en Florida.",
+    "fr": "Londres cherche à remettre au jour ses rivières cachées, une immense mosaïque antique est découverte dans l'école d'Aristote en Grèce et un homme de 99 ans obtient son diplôme universitaire en Floride."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Monday 28 December.",
+                "es": "del lunes 28 de diciembre.",
+                "fr": "du lundi 28 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "London wants to uncover its hidden rivers.",
+                "es": "Londres quiere destapar sus ríos ocultos.",
+                "fr": "Londres veut faire réapparaître ses rivières cachées."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "About 21 old rivers and streams",
+                "es": "Unos 21 ríos y arroyos antiguos",
+                "fr": "Environ 21 rivières et ruisseaux anciens"
+              }
+            },
+            {
+              "text": {
+                "en": "are lost under the city.",
+                "es": "están perdidos bajo la ciudad.",
+                "fr": "sont perdus sous la ville."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Many were very dirty,",
+                "es": "Muchos estaban muy sucios",
+                "fr": "Beaucoup étaient très sales,"
+              }
+            },
+            {
+              "text": {
+                "en": "so people covered them long ago.",
+                "es": "y por eso los taparon hace mucho tiempo.",
+                "fr": "alors on les a recouverts il y a longtemps."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2016, one stream in north London",
+                "es": "En 2016, un arroyo del norte de Londres",
+                "fr": "En 2016, un ruisseau du nord de Londres"
+              }
+            },
+            {
+              "text": {
+                "en": "came back into the light.",
+                "es": "volvió a ver la luz.",
+                "fr": "a revu la lumière du jour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Birds soon returned.",
+                "es": "Los pájaros volvieron pronto.",
+                "fr": "Les oiseaux sont vite revenus."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now the city will look",
+                "es": "Ahora la ciudad estudiará",
+                "fr": "Maintenant, la ville va étudier"
+              }
+            },
+            {
+              "text": {
+                "en": "at ten more areas.",
+                "es": "otras diez zonas.",
+                "fr": "dix autres zones."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A huge old mosaic",
+                "es": "Un enorme mosaico antiguo",
+                "fr": "Une immense mosaïque ancienne"
+              }
+            },
+            {
+              "text": {
+                "en": "has been found in Greece.",
+                "es": "ha aparecido en Grecia.",
+                "fr": "a été découverte en Grèce."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is a floor",
+                "es": "Es un suelo",
+                "fr": "C'est un sol"
+              }
+            },
+            {
+              "text": {
+                "en": "made of thousands of small stones.",
+                "es": "hecho con miles de piedrecitas.",
+                "fr": "fait de milliers de petits cailloux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It was in a famous school.",
+                "es": "Estaba en una escuela famosa.",
+                "fr": "Il se trouvait dans une école célèbre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "There, Aristotle taught",
+                "es": "Allí, Aristóteles dio clase",
+                "fr": "Là, Aristote a enseigné"
+              }
+            },
+            {
+              "text": {
+                "en": "the young Alexander the Great.",
+                "es": "al joven Alejandro Magno.",
+                "fr": "au jeune Alexandre le Grand."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The floor shows",
+                "es": "El suelo muestra",
+                "fr": "Le sol montre"
+              }
+            },
+            {
+              "text": {
+                "en": "a big white flower.",
+                "es": "una gran flor blanca.",
+                "fr": "une grande fleur blanche."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The workers took off their shoes",
+                "es": "Los trabajadores se quitaron los zapatos",
+                "fr": "Les ouvriers ont enlevé leurs chaussures"
+              }
+            },
+            {
+              "text": {
+                "en": "to protect it.",
+                "es": "para protegerlo.",
+                "fr": "pour le protéger."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man of 99",
+                "es": "Un hombre de 99 años",
+                "fr": "Un homme de 99 ans"
+              }
+            },
+            {
+              "text": {
+                "en": "has finished university in Florida.",
+                "es": "ha terminado la universidad en Florida.",
+                "fr": "a terminé l'université en Floride."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ed Cerni left school at 13",
+                "es": "Ed Cerni dejó la escuela a los 13 años",
+                "fr": "Ed Cerni a quitté l'école à 13 ans"
+              }
+            },
+            {
+              "text": {
+                "en": "to help his family.",
+                "es": "para ayudar a su familia.",
+                "fr": "pour aider sa famille."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Later, he joined the navy",
+                "es": "Más tarde entró en la marina",
+                "fr": "Plus tard, il est entré dans la marine"
+              }
+            },
+            {
+              "text": {
+                "en": "and started a business.",
+                "es": "y montó una empresa.",
+                "fr": "et a créé une entreprise."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "But he still wanted a degree.",
+                "es": "Pero seguía queriendo un título.",
+                "fr": "Mais il voulait toujours un diplôme."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "His granddaughter Violet helped him",
+                "es": "Su nieta Violet lo ayudó",
+                "fr": "Sa petite-fille Violet l'a aidé"
+              }
+            },
+            {
+              "text": {
+                "en": "with his last two courses.",
+                "es": "con sus dos últimas asignaturas.",
+                "fr": "pour ses deux derniers cours."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "At the ceremony,",
+                "es": "En la ceremonia,",
+                "fr": "À la cérémonie,"
+              }
+            },
+            {
+              "text": {
+                "en": "about 8,000 people stood up for him.",
+                "es": "unas 8000 personas se pusieron de pie por él.",
+                "fr": "environ 8 000 personnes se sont levées pour lui."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Monday.",
+                "es": "Que tengas un buen lunes.",
+                "fr": "Passez un bon lundi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
