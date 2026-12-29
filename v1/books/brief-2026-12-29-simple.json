@@ -1,0 +1,383 @@
+{
+  "id": "brief-2026-12-29-simple",
+  "title": {
+    "en": "Good news, 29 December",
+    "es": "Buenas noticias, 29 de diciembre",
+    "fr": "Bonnes nouvelles, 29 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: LA Collects 3.3 Bil. Gallons of Water During Recent Storms, Equal to 5,000 Olympic-sized Pools (Good News Network, 27 December 2026, from a press release by the Mayor of Los Angeles and the Los Angeles Department of Water and Power); New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90% (Good News Network, 28 December 2026, citing the South China Morning Post); Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas (Good News Network, 27 December 2026, from SWNS). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/; https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/; https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/; https://ladwpnews.com/mayor-bass-announces-3-3-billion-gallons-of-water-captured-during-recent-winter-storm-enough-to-serve-40000-households-annually/",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "Los Angeles saves a huge amount of rainwater, a safer kind of scanner reaches hospitals in China, and families meet again at a London airport for Christmas.",
+    "es": "Los Ángeles guarda una enorme cantidad de agua de lluvia, un tipo de escáner más seguro llega a los hospitales de China y las familias se reencuentran en un aeropuerto de Londres por Navidad.",
+    "fr": "Los Angeles récupère une énorme quantité d'eau de pluie, un scanner plus sûr arrive dans des hôpitaux en Chine et des familles se retrouvent dans un aéroport de Londres pour Noël."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Tuesday 29 December.",
+                "es": "del martes 29 de diciembre.",
+                "fr": "du mardi 29 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Los Angeles has saved",
+                "es": "Los Ángeles ha guardado",
+                "fr": "Los Angeles a récupéré"
+              }
+            },
+            {
+              "text": {
+                "en": "a huge amount of rain.",
+                "es": "una enorme cantidad de lluvia.",
+                "fr": "une énorme quantité de pluie."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Big storms came",
+                "es": "Llegaron grandes tormentas",
+                "fr": "De fortes tempêtes sont arrivées"
+              }
+            },
+            {
+              "text": {
+                "en": "at the start of December.",
+                "es": "a principios de diciembre.",
+                "fr": "début décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The city caught the water",
+                "es": "La ciudad recogió el agua",
+                "fr": "La ville a recueilli l'eau"
+              }
+            },
+            {
+              "text": {
+                "en": "and stored it for later.",
+                "es": "y la guardó para más tarde.",
+                "fr": "et l'a gardée pour plus tard."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It could fill",
+                "es": "Podría llenar",
+                "fr": "Elle pourrait remplir"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 5,000 Olympic pools.",
+                "es": "más de 5000 piscinas olímpicas.",
+                "fr": "plus de 5 000 piscines olympiques."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "That is enough water",
+                "es": "Es agua suficiente",
+                "fr": "C'est assez d'eau"
+              }
+            },
+            {
+              "text": {
+                "en": "for more than 40,000 homes for a year.",
+                "es": "para más de 40 000 hogares durante un año.",
+                "fr": "pour plus de 40 000 foyers pendant un an."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Some people also collect rain",
+                "es": "Algunas personas también recogen lluvia",
+                "fr": "Certains habitants recueillent aussi la pluie"
+              }
+            },
+            {
+              "text": {
+                "en": "in barrels at home.",
+                "es": "en barriles en casa.",
+                "fr": "dans des tonneaux chez eux."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Hospitals in China",
+                "es": "Hospitales de China",
+                "fr": "Des hôpitaux en Chine"
+              }
+            },
+            {
+              "text": {
+                "en": "have a new, safer scanner.",
+                "es": "tienen un escáner nuevo y más seguro.",
+                "fr": "ont un nouveau scanner plus sûr."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Doctors use scanners",
+                "es": "Los médicos usan escáneres",
+                "fr": "Les médecins utilisent des scanners"
+              }
+            },
+            {
+              "text": {
+                "en": "to look inside the body.",
+                "es": "para ver el interior del cuerpo.",
+                "fr": "pour voir l'intérieur du corps."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "But normal scanners use radiation.",
+                "es": "Pero los escáneres normales usan radiación.",
+                "fr": "Mais les scanners classiques utilisent des radiations."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The new one can use",
+                "es": "El nuevo puede usar",
+                "fr": "Le nouveau peut en utiliser"
+              }
+            },
+            {
+              "text": {
+                "en": "up to 90% less.",
+                "es": "hasta un 90 % menos.",
+                "fr": "jusqu'à 90 % de moins."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Its pictures are also clearer.",
+                "es": "Sus imágenes también son más claras.",
+                "fr": "Ses images sont aussi plus nettes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This is very good for children,",
+                "es": "Esto es muy bueno para los niños",
+                "fr": "C'est très bien pour les enfants"
+              }
+            },
+            {
+              "text": {
+                "en": "and for people who need many scans.",
+                "es": "y para quienes necesitan muchas pruebas.",
+                "fr": "et pour ceux qui ont besoin de nombreux examens."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Families met again",
+                "es": "Las familias se reencontraron",
+                "fr": "Des familles se sont retrouvées"
+              }
+            },
+            {
+              "text": {
+                "en": "at a London airport for Christmas.",
+                "es": "en un aeropuerto de Londres por Navidad.",
+                "fr": "dans un aéroport de Londres pour Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "There were big hugs",
+                "es": "Hubo grandes abrazos",
+                "fr": "Il y a eu de gros câlins"
+              }
+            },
+            {
+              "text": {
+                "en": "and happy tears at Heathrow.",
+                "es": "y lágrimas de alegría en Heathrow.",
+                "fr": "et des larmes de joie à Heathrow."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "James flew home from Miami",
+                "es": "James voló a casa desde Miami",
+                "fr": "James est rentré de Miami"
+              }
+            },
+            {
+              "text": {
+                "en": "to see his family.",
+                "es": "para ver a su familia.",
+                "fr": "pour voir sa famille."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three parents waited with a balloon",
+                "es": "Tres padres esperaban con un globo",
+                "fr": "Trois parents, un ballon à la main,"
+              }
+            },
+            {
+              "text": {
+                "en": "for their daughters.",
+                "es": "a sus hijas.",
+                "fr": "attendaient leurs filles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Shanna met a close friend",
+                "es": "Shanna recibió a una buena amiga",
+                "fr": "Shanna a accueilli une amie proche"
+              }
+            },
+            {
+              "text": {
+                "en": "from Los Angeles.",
+                "es": "que venía de Los Ángeles.",
+                "fr": "venue de Los Angeles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It was her friend's first visit to England.",
+                "es": "Era la primera visita de su amiga a Inglaterra.",
+                "fr": "C'était la première visite de son amie en Angleterre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Tuesday.",
+                "es": "Que tengas un buen martes.",
+                "fr": "Passez un bon mardi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
