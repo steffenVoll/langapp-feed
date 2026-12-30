@@ -1,0 +1,387 @@
+{
+  "id": "brief-2026-12-30-simple",
+  "title": {
+    "en": "Good news, 30 December",
+    "es": "Buenas noticias, 30 de diciembre",
+    "fr": "Bonnes nouvelles, 30 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries (Good News Network, 29 December 2026, from the nonprofit Medical Open World); San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities (Good News Network, 29 December 2026, citing Dong-A Ilbo, Yonhap News Agency and Seoul Economic Daily); Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community (Good News Network, 30 December 2026, from the Magic Potty organisers and the charity Coldwater). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/; https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/; https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/; https://www.medicalopenworld.org/en/proyecto-incunest/; https://www.medicalopenworld.org/en/premio-girona-pablo-sanchez/; https://en.sedaily.com/sports/2026/12/28/lee-jung-hoo-donates-249-million-won-for-children-with; https://www.coldwater.me/programs",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "A low-cost incubator from Spain helps thousands of babies, a South Korean baseball star turns his hits into gifts for children, and a funny Christmas display in Missouri collects food for families.",
+    "es": "Una incubadora barata creada en España ayuda a miles de bebés, una estrella surcoreana del béisbol convierte sus hits en donaciones para niños y una divertida decoración navideña en Misuri reúne comida para familias.",
+    "fr": "Un incubateur bon marché conçu en Espagne aide des milliers de bébés, une star sud-coréenne du baseball transforme ses coups sûrs en dons pour des enfants et un drôle de décor de Noël dans le Missouri récolte de la nourriture pour des familles."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Wednesday 30 December.",
+                "es": "del miércoles 30 de diciembre.",
+                "fr": "du mercredi 30 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A low-cost incubator from Spain",
+                "es": "Una incubadora barata creada en España",
+                "fr": "Un incubateur bon marché conçu en Espagne"
+              }
+            },
+            {
+              "text": {
+                "en": "has helped over 5,000 babies.",
+                "es": "ha ayudado a más de 5000 bebés.",
+                "fr": "a aidé plus de 5 000 bébés."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Some babies are born too early.",
+                "es": "Algunos bebés nacen demasiado pronto.",
+                "fr": "Certains bébés naissent trop tôt."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "An incubator keeps them warm and safe.",
+                "es": "Una incubadora los mantiene calientes y seguros.",
+                "fr": "Un incubateur les garde au chaud et en sécurité."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "But most incubators cost a lot.",
+                "es": "Pero la mayoría de las incubadoras son muy caras.",
+                "fr": "Mais la plupart des incubateurs coûtent très cher."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This one is small and light,",
+                "es": "Esta es pequeña y ligera,",
+                "fr": "Celui-ci est petit et léger,"
+              }
+            },
+            {
+              "text": {
+                "en": "so it is easy to move.",
+                "es": "así que es fácil de transportar.",
+                "fr": "il est donc facile à transporter."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It can even run",
+                "es": "Incluso puede funcionar",
+                "fr": "Il peut même fonctionner"
+              }
+            },
+            {
+              "text": {
+                "en": "on a car battery.",
+                "es": "con la batería de un coche.",
+                "fr": "sur une batterie de voiture."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today it is used",
+                "es": "Hoy se utiliza",
+                "fr": "Aujourd'hui, il est utilisé"
+              }
+            },
+            {
+              "text": {
+                "en": "in 37 countries.",
+                "es": "en 37 países.",
+                "fr": "dans 37 pays."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A baseball star has helped",
+                "es": "Una estrella del béisbol ha ayudado",
+                "fr": "Une star du baseball a aidé"
+              }
+            },
+            {
+              "text": {
+                "en": "children with disabilities in South Korea.",
+                "es": "a niños con discapacidad en Corea del Sur.",
+                "fr": "des enfants handicapés en Corée du Sud."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Jung Hoo Lee plays",
+                "es": "Jung Hoo Lee juega",
+                "fr": "Jung Hoo Lee joue"
+              }
+            },
+            {
+              "text": {
+                "en": "for a team in San Francisco.",
+                "es": "en un equipo de San Francisco.",
+                "fr": "dans une équipe de San Francisco."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He promised to give money",
+                "es": "Prometió donar dinero",
+                "fr": "Il a promis de donner de l'argent"
+              }
+            },
+            {
+              "text": {
+                "en": "for every hit.",
+                "es": "por cada hit.",
+                "fr": "pour chaque coup sûr."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He made 149 hits this season.",
+                "es": "Esta temporada consiguió 149 hits.",
+                "fr": "Il a réussi 149 coups sûrs cette saison."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then he added",
+                "es": "Después añadió",
+                "fr": "Puis il a ajouté"
+              }
+            },
+            {
+              "text": {
+                "en": "some extra money.",
+                "es": "un poco más de dinero.",
+                "fr": "un peu plus d'argent."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It will help children",
+                "es": "Ayudará a los niños",
+                "fr": "Cet argent aidera des enfants"
+              }
+            },
+            {
+              "text": {
+                "en": "to get the treatment they need.",
+                "es": "a recibir el tratamiento que necesitan.",
+                "fr": "à recevoir les soins dont ils ont besoin."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A funny Christmas display in Missouri",
+                "es": "Una divertida decoración navideña en Misuri",
+                "fr": "Un drôle de décor de Noël dans le Missouri"
+              }
+            },
+            {
+              "text": {
+                "en": "is helping to feed families.",
+                "es": "ayuda a dar de comer a familias.",
+                "fr": "aide à nourrir des familles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In 2017, workers left",
+                "es": "En 2017, unos obreros dejaron",
+                "fr": "En 2017, des ouvriers ont laissé"
+              }
+            },
+            {
+              "text": {
+                "en": "a portable toilet by a road.",
+                "es": "un baño portátil junto a una carretera.",
+                "fr": "des toilettes mobiles au bord d'une route."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Troy Jackson and his daughter",
+                "es": "Troy Jackson y su hija",
+                "fr": "Troy Jackson et sa fille"
+              }
+            },
+            {
+              "text": {
+                "en": "covered it with lights.",
+                "es": "lo cubrieron de luces.",
+                "fr": "les ont couvertes de lumières."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "People stopped to take photos.",
+                "es": "La gente se paraba a hacer fotos.",
+                "fr": "Les gens s'arrêtaient pour prendre des photos."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "So the family added",
+                "es": "Así que la familia puso",
+                "fr": "Alors la famille a installé"
+              }
+            },
+            {
+              "text": {
+                "en": "a box for food.",
+                "es": "una caja para la comida.",
+                "fr": "une boîte pour la nourriture."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now they have collected",
+                "es": "Ya han reunido",
+                "fr": "Ils ont maintenant récolté"
+              }
+            },
+            {
+              "text": {
+                "en": "over 4,500 kilos.",
+                "es": "más de 4500 kilos.",
+                "fr": "plus de 4 500 kilos."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Wednesday.",
+                "es": "Que tengas un buen miércoles.",
+                "fr": "Passez un bon mercredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

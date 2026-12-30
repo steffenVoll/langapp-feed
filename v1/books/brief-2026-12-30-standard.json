@@ -1,0 +1,541 @@
+{
+  "id": "brief-2026-12-30-standard",
+  "title": {
+    "en": "Good news, 30 December",
+    "es": "Buenas noticias, 30 de diciembre",
+    "fr": "Bonnes nouvelles, 30 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries (Good News Network, 29 December 2026, from the nonprofit Medical Open World); San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities (Good News Network, 29 December 2026, citing Dong-A Ilbo, Yonhap News Agency and Seoul Economic Daily); Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community (Good News Network, 30 December 2026, from the Magic Potty organisers and the charity Coldwater). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/; https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/; https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/; https://www.medicalopenworld.org/en/proyecto-incunest/; https://www.medicalopenworld.org/en/premio-girona-pablo-sanchez/; https://en.sedaily.com/sports/2026/12/28/lee-jung-hoo-donates-249-million-won-for-children-with; https://www.coldwater.me/programs",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "A low-cost incubator from Spain helps thousands of babies, a South Korean baseball star turns his hits into gifts for children, and a funny Christmas display in Missouri collects food for families.",
+    "es": "Una incubadora barata creada en España ayuda a miles de bebés, una estrella surcoreana del béisbol convierte sus hits en donaciones para niños y una divertida decoración navideña en Misuri reúne comida para familias.",
+    "fr": "Un incubateur bon marché conçu en Espagne aide des milliers de bébés, une star sud-coréenne du baseball transforme ses coups sûrs en dons pour des enfants et un drôle de décor de Noël dans le Missouri récolte de la nourriture pour des familles."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Wednesday 30 December.",
+                "es": "del miércoles 30 de diciembre.",
+                "fr": "du mercredi 30 décembre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from Spain, South Korea and the United States.",
+                "es": "de España, Corea del Sur y Estados Unidos.",
+                "fr": "venues d'Espagne, de Corée du Sud et des États-Unis."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A low-cost incubator designed in Spain",
+                "es": "Una incubadora barata diseñada en España",
+                "fr": "Un incubateur bon marché conçu en Espagne"
+              }
+            },
+            {
+              "text": {
+                "en": "has helped more than 5,000 babies.",
+                "es": "ha ayudado a más de 5000 bebés.",
+                "fr": "a aidé plus de 5 000 bébés."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is called the IncuNest,",
+                "es": "Se llama IncuNest",
+                "fr": "Il s'appelle l'IncuNest"
+              }
+            },
+            {
+              "text": {
+                "en": "and it was developed",
+                "es": "y la ha desarrollado",
+                "fr": "et il a été mis au point"
+              }
+            },
+            {
+              "text": {
+                "en": "by a charity called Medical Open World.",
+                "es": "una organización benéfica llamada Medical Open World.",
+                "fr": "par une association appelée Medical Open World."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Ordinary incubators can cost",
+                "es": "Las incubadoras normales pueden costar",
+                "fr": "Les incubateurs classiques peuvent coûter"
+              }
+            },
+            {
+              "text": {
+                "en": "tens of thousands of euros,",
+                "es": "decenas de miles de euros,",
+                "fr": "des dizaines de milliers d'euros,"
+              }
+            },
+            {
+              "text": {
+                "en": "but the materials for this one",
+                "es": "pero los materiales de esta",
+                "fr": "mais les matériaux de celui-ci"
+              }
+            },
+            {
+              "text": {
+                "en": "cost only about 350.",
+                "es": "cuestan solo unos 350.",
+                "fr": "n'en coûtent qu'environ 350."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It is light enough to carry,",
+                "es": "Es tan ligera que se puede transportar,",
+                "fr": "Il est assez léger pour être transporté,"
+              }
+            },
+            {
+              "text": {
+                "en": "and it can run on a car battery",
+                "es": "y puede funcionar con la batería de un coche",
+                "fr": "et il peut fonctionner sur une batterie de voiture"
+              }
+            },
+            {
+              "text": {
+                "en": "where electricity is not reliable.",
+                "es": "donde la electricidad no es fiable.",
+                "fr": "là où l'électricité n'est pas fiable."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The incubators are built",
+                "es": "Las incubadoras se fabrican",
+                "fr": "Les incubateurs sont fabriqués"
+              }
+            },
+            {
+              "text": {
+                "en": "at training centres across Spain,",
+                "es": "en centros de formación de toda España,",
+                "fr": "dans des centres de formation partout en Espagne,"
+              }
+            },
+            {
+              "text": {
+                "en": "where students learn technical skills.",
+                "es": "donde los estudiantes adquieren conocimientos técnicos.",
+                "fr": "où des élèves acquièrent des compétences techniques."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "So far, 305 of them",
+                "es": "Hasta ahora, 305 de ellas",
+                "fr": "À ce jour, 305 d'entre eux"
+              }
+            },
+            {
+              "text": {
+                "en": "have reached 37 countries,",
+                "es": "han llegado a 37 países,",
+                "fr": "sont arrivés dans 37 pays,"
+              }
+            },
+            {
+              "text": {
+                "en": "including Peru, Senegal and India.",
+                "es": "entre ellos Perú, Senegal y la India.",
+                "fr": "dont le Pérou, le Sénégal et l'Inde."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A South Korean baseball star",
+                "es": "Una estrella surcoreana del béisbol",
+                "fr": "Une star sud-coréenne du baseball"
+              }
+            },
+            {
+              "text": {
+                "en": "has turned his hits",
+                "es": "ha convertido sus hits",
+                "fr": "a transformé ses coups sûrs"
+              }
+            },
+            {
+              "text": {
+                "en": "into help for children with disabilities.",
+                "es": "en ayuda para niños con discapacidad.",
+                "fr": "en aide aux enfants handicapés."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Jung Hoo Lee plays",
+                "es": "Jung Hoo Lee juega",
+                "fr": "Jung Hoo Lee joue"
+              }
+            },
+            {
+              "text": {
+                "en": "for the San Francisco Giants.",
+                "es": "en los San Francisco Giants.",
+                "fr": "pour les Giants de San Francisco."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Before the season began,",
+                "es": "Antes de que empezara la temporada,",
+                "fr": "Avant le début de la saison,"
+              }
+            },
+            {
+              "text": {
+                "en": "he promised about 75 dollars",
+                "es": "prometió unos 75 dólares",
+                "fr": "il a promis environ 75 dollars"
+              }
+            },
+            {
+              "text": {
+                "en": "for every hit he made.",
+                "es": "por cada hit que consiguiera.",
+                "fr": "pour chaque coup sûr."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He finished with 149 hits,",
+                "es": "Terminó con 149 hits",
+                "fr": "Il a terminé avec 149 coups sûrs,"
+              }
+            },
+            {
+              "text": {
+                "en": "then added more of his own money.",
+                "es": "y luego añadió más dinero de su bolsillo.",
+                "fr": "puis a ajouté encore de l'argent de sa poche."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In total, he gave around 18,600 dollars",
+                "es": "En total, donó unos 18 600 dólares",
+                "fr": "Au total, il a donné environ 18 600 dollars"
+              }
+            },
+            {
+              "text": {
+                "en": "to the Purme Foundation,",
+                "es": "a la Fundación Purme,",
+                "fr": "à la fondation Purme,"
+              }
+            },
+            {
+              "text": {
+                "en": "which supports a children's hospital in Seoul.",
+                "es": "que apoya un hospital infantil en Seúl.",
+                "fr": "qui soutient un hôpital pour enfants à Séoul."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The money will pay",
+                "es": "El dinero servirá para pagar",
+                "fr": "Cet argent financera"
+              }
+            },
+            {
+              "text": {
+                "en": "for rehabilitation programmes.",
+                "es": "programas de rehabilitación.",
+                "fr": "des programmes de rééducation."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Lee has now supported the foundation",
+                "es": "Lee ya ha apoyado a la fundación",
+                "fr": "Lee soutient maintenant la fondation"
+              }
+            },
+            {
+              "text": {
+                "en": "for eight years in a row.",
+                "es": "durante ocho años seguidos.",
+                "fr": "depuis huit années consécutives."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "An abandoned portable toilet in Missouri",
+                "es": "Un baño portátil abandonado en Misuri",
+                "fr": "Des toilettes mobiles abandonnées dans le Missouri"
+              }
+            },
+            {
+              "text": {
+                "en": "is helping to feed local families.",
+                "es": "ayuda a dar de comer a familias de la zona.",
+                "fr": "aident à nourrir des familles du coin."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Builders left it beside a road",
+                "es": "Unos obreros lo dejaron junto a una carretera",
+                "fr": "Des ouvriers les ont laissées au bord d'une route"
+              }
+            },
+            {
+              "text": {
+                "en": "in Lee's Summit in 2017.",
+                "es": "en Lee's Summit en 2017.",
+                "fr": "à Lee's Summit en 2017."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "That Christmas, Troy Jackson",
+                "es": "Aquella Navidad, Troy Jackson",
+                "fr": "Ce Noël-là, Troy Jackson"
+              }
+            },
+            {
+              "text": {
+                "en": "and his daughter Parker",
+                "es": "y su hija Parker",
+                "fr": "et sa fille Parker"
+              }
+            },
+            {
+              "text": {
+                "en": "found that most of their lights",
+                "es": "vieron que la mayoría de sus luces",
+                "fr": "ont découvert que la plupart de leurs lumières"
+              }
+            },
+            {
+              "text": {
+                "en": "no longer worked.",
+                "es": "ya no funcionaban.",
+                "fr": "ne marchaient plus."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "As a joke, they used the rest",
+                "es": "En broma, usaron las demás",
+                "fr": "Pour rire, ils ont utilisé les autres"
+              }
+            },
+            {
+              "text": {
+                "en": "to decorate the toilet.",
+                "es": "para decorar el baño.",
+                "fr": "pour décorer les toilettes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Drivers began stopping for photographs,",
+                "es": "Los conductores empezaron a pararse para hacer fotos,",
+                "fr": "Des automobilistes ont commencé à s'arrêter pour prendre des photos,"
+              }
+            },
+            {
+              "text": {
+                "en": "so the family added",
+                "es": "así que la familia puso",
+                "fr": "alors la famille a installé"
+              }
+            },
+            {
+              "text": {
+                "en": "a box for food donations.",
+                "es": "una caja para donar comida.",
+                "fr": "une boîte pour les dons de nourriture."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Now in its tenth season,",
+                "es": "Ya en su décima temporada,",
+                "fr": "Aujourd'hui dans sa dixième saison,"
+              }
+            },
+            {
+              "text": {
+                "en": "the Magic Potty has tens of thousands of lights",
+                "es": "el Magic Potty tiene decenas de miles de luces",
+                "fr": "le Magic Potty compte des dizaines de milliers de lumières"
+              }
+            },
+            {
+              "text": {
+                "en": "and has collected",
+                "es": "y ha reunido",
+                "fr": "et a permis de récolter"
+              }
+            },
+            {
+              "text": {
+                "en": "over four and a half tonnes of food.",
+                "es": "más de cuatro toneladas y media de comida.",
+                "fr": "plus de quatre tonnes et demie de nourriture."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Wednesday.",
+                "es": "y que tengas un buen miércoles.",
+                "fr": "et bon mercredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
