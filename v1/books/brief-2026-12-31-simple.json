@@ -1,0 +1,419 @@
+{
+  "id": "brief-2026-12-31-simple",
+  "title": {
+    "en": "Good news, 31 December",
+    "es": "Buenas noticias, 31 de diciembre",
+    "fr": "Bonnes nouvelles, 31 décembre"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Deforestation in Two of Brazil's Critical Ecosystems Slows to Lowest Level on Record in 2026 (Good News Network, 30 December 2026, from Brazil's National Institute for Space Research, INPE, and Brazil's Restoration Observatory); Runner Prepares for 365th Charity Half Marathon on New Year's Eve (Good News Network, 30 December 2026, from an interview with Mark Allison and his blog and fundraising page); Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman's Beloved Dog Home (Good News Network, 31 December 2026, first reported by Spectrum News 1). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/; https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/; https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/; https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-11/biome-restoration-brazil-more-triples-five-years; https://www.justgiving.com/page/rungeordierun365; https://spectrumlocalnews.com/nys/rochester/news/2026/11/12/tucker-lost-dog-adirondack-mountains",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "Brazil loses far less forest than before, a runner in England reaches the last of his 365 half marathons, and a trail of hot dogs brings a lost dog home in New York State.",
+    "es": "Brasil pierde mucho menos bosque que antes, un corredor inglés llega a la última de sus 365 medias maratones y un rastro de salchichas devuelve a casa a un perro perdido en el estado de Nueva York.",
+    "fr": "Le Brésil perd beaucoup moins de forêt qu'avant, un coureur anglais arrive au dernier de ses 365 semi-marathons et une piste de saucisses ramène chez lui un chien perdu dans l'État de New York."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Thursday 31 December.",
+                "es": "del jueves 31 de diciembre.",
+                "fr": "du jeudi 31 décembre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Brazil is losing far fewer trees.",
+                "es": "Brasil está perdiendo muchos menos árboles.",
+                "fr": "Le Brésil perd beaucoup moins d'arbres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The Amazon is a huge rainforest.",
+                "es": "La Amazonia es una selva enorme.",
+                "fr": "L'Amazonie est une immense forêt tropicale."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "For many years,",
+                "es": "Durante muchos años,",
+                "fr": "Pendant de nombreuses années,"
+              }
+            },
+            {
+              "text": {
+                "en": "people cut down its trees.",
+                "es": "la gente ha talado sus árboles.",
+                "fr": "on a abattu ses arbres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "But this year, the losses fell",
+                "es": "Pero este año, las pérdidas bajaron",
+                "fr": "Mais cette année, les pertes ont baissé"
+              }
+            },
+            {
+              "text": {
+                "en": "by 42 percent.",
+                "es": "un 42 %.",
+                "fr": "de 42 %."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "That is the lowest level",
+                "es": "Es el nivel más bajo",
+                "fr": "C'est le niveau le plus bas"
+              }
+            },
+            {
+              "text": {
+                "en": "since records began.",
+                "es": "desde que hay registros.",
+                "fr": "depuis le début des relevés."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Satellites watch the forest",
+                "es": "Los satélites vigilan la selva",
+                "fr": "Des satellites surveillent la forêt"
+              }
+            },
+            {
+              "text": {
+                "en": "from space.",
+                "es": "desde el espacio.",
+                "fr": "depuis l'espace."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In some places,",
+                "es": "En algunos lugares,",
+                "fr": "À certains endroits,"
+              }
+            },
+            {
+              "text": {
+                "en": "the forest is growing back.",
+                "es": "la selva vuelve a crecer.",
+                "fr": "la forêt repousse."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A man in England has run",
+                "es": "Un hombre de Inglaterra ha corrido",
+                "fr": "En Angleterre, un homme a couru"
+              }
+            },
+            {
+              "text": {
+                "en": "a half marathon every day this year.",
+                "es": "una media maratón cada día de este año.",
+                "fr": "un semi-marathon chaque jour cette année."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "His name is Mark Allison.",
+                "es": "Se llama Mark Allison.",
+                "fr": "Il s'appelle Mark Allison."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Each run is 21 kilometres.",
+                "es": "Cada carrera es de 21 kilómetros.",
+                "fr": "Chaque course fait 21 kilomètres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He even ran",
+                "es": "Corrió incluso",
+                "fr": "Il a même couru"
+              }
+            },
+            {
+              "text": {
+                "en": "on Christmas Day.",
+                "es": "el día de Navidad.",
+                "fr": "le jour de Noël."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "He is raising money",
+                "es": "Recauda dinero",
+                "fr": "Il récolte de l'argent"
+              }
+            },
+            {
+              "text": {
+                "en": "for a hospice",
+                "es": "para un centro de cuidados paliativos",
+                "fr": "pour un centre de soins palliatifs"
+              }
+            },
+            {
+              "text": {
+                "en": "that cared for his mother.",
+                "es": "que cuidó de su madre.",
+                "fr": "qui s'est occupé de sa mère."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "People have given",
+                "es": "La gente ha donado",
+                "fr": "Les gens ont donné"
+              }
+            },
+            {
+              "text": {
+                "en": "about 10,000 dollars.",
+                "es": "unos 10 000 dólares.",
+                "fr": "environ 10 000 dollars."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Today he plans to run",
+                "es": "Hoy piensa correr",
+                "fr": "Aujourd'hui, il prévoit de courir"
+              }
+            },
+            {
+              "text": {
+                "en": "number 365.",
+                "es": "la número 365.",
+                "fr": "son 365e semi-marathon."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A lost dog in New York State",
+                "es": "Un perro perdido en el estado de Nueva York",
+                "fr": "Un chien perdu dans l'État de New York"
+              }
+            },
+            {
+              "text": {
+                "en": "is home again.",
+                "es": "ya está en casa.",
+                "fr": "est rentré chez lui."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Tucker was walking in the mountains",
+                "es": "Tucker paseaba por las montañas",
+                "fr": "Tucker se promenait en montagne"
+              }
+            },
+            {
+              "text": {
+                "en": "with his owner, Sam.",
+                "es": "con su dueña, Sam.",
+                "fr": "avec sa maîtresse, Sam."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Suddenly, he ran away.",
+                "es": "De repente, se escapó.",
+                "fr": "Soudain, il s'est enfui."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Someone even saw him",
+                "es": "Alguien incluso lo vio",
+                "fr": "Quelqu'un l'a même vu"
+              }
+            },
+            {
+              "text": {
+                "en": "with a family of coyotes.",
+                "es": "con una familia de coyotes.",
+                "fr": "avec une famille de coyotes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Weeks later, he came",
+                "es": "Semanas después, llegó",
+                "fr": "Des semaines plus tard, il est arrivé"
+              }
+            },
+            {
+              "text": {
+                "en": "to a woman's house.",
+                "es": "a la casa de una mujer.",
+                "fr": "devant la maison d'une femme."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "She put hot dogs on the ground,",
+                "es": "Ella puso salchichas en el suelo",
+                "fr": "Elle a posé des saucisses par terre,"
+              }
+            },
+            {
+              "text": {
+                "en": "and Tucker followed them",
+                "es": "y Tucker las siguió",
+                "fr": "et Tucker les a suivies"
+              }
+            },
+            {
+              "text": {
+                "en": "into a big cage.",
+                "es": "hasta una jaula grande.",
+                "fr": "jusque dans une grande cage."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Thursday.",
+                "es": "Que tengas un buen jueves.",
+                "fr": "Passez un bon jeudi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,14 @@
  "format": 1,
  "briefs": [
   {
+   "id": "brief-2026-12-31-standard",
+   "path": "books/brief-2026-12-31-standard.json"
+  },
+  {
+   "id": "brief-2026-12-31-simple",
+   "path": "books/brief-2026-12-31-simple.json"
+  },
+  {
    "id": "brief-2026-12-30-standard",
    "path": "books/brief-2026-12-30-standard.json"
   },
@@ -92,26 +100,6 @@
     "fr"
    ],
    "audioRev": "56e25431bd1c"
-  },
-  {
-   "id": "brief-2026-12-23-standard",
-   "path": "books/brief-2026-12-23-standard.json",
-   "audio": [
-    "en",
-    "es",
-    "fr"
-   ],
-   "audioRev": "febfd73c8e86"
-  },
-  {
-   "id": "brief-2026-12-23-simple",
-   "path": "books/brief-2026-12-23-simple.json",
-   "audio": [
-    "en",
-    "es",
-    "fr"
-   ],
-   "audioRev": "f52113e358d3"
   }
  ]
 }
