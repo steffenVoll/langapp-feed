@@ -1,0 +1,552 @@
+{
+  "id": "brief-2027-01-01-standard",
+  "title": {
+    "en": "Good news, 1 January",
+    "es": "Buenas noticias, 1 de enero",
+    "fr": "Bonnes nouvelles, 1er janvier"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Middle School's Mini-Sailboat Project 'Mr. Boat-Jangles' Completes 197-day Trip, Lands in England (Good News Network, 1 January 2027, first reported by WCTI); ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert (Good News Network, 30 December 2026, from the Prince Mohammed bin Salman Royal Reserve); Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows (Good News Network, 31 December 2026, from Oregon State University research published in Science Advances). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/; https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/; https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/; https://wcti12.com/news/local/newport-middle-students-mini-boat-washes-ashore-in-cornwall-after-197-day-voyage; https://www.science.org/doi/10.1126/sciadv.aem9401",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "A school's little boat crosses the Atlantic to England, rare wild cats return to a reserve in Saudi Arabia, and trees around the world take in more carbon dioxide than a century ago.",
+    "es": "El barquito de un colegio cruza el Atlántico hasta Inglaterra, unos felinos poco comunes vuelven a una reserva de Arabia Saudí y los árboles de todo el mundo absorben más dióxido de carbono que hace un siglo.",
+    "fr": "Le petit bateau d'un collège traverse l'Atlantique jusqu'en Angleterre, des félins rares reviennent dans une réserve d'Arabie saoudite et les arbres du monde entier absorbent plus de dioxyde de carbone qu'il y a un siècle."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Friday 1 January.",
+                "es": "del viernes 1 de enero.",
+                "fr": "du vendredi 1er janvier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from England, Saudi Arabia",
+                "es": "de Inglaterra, Arabia Saudí",
+                "fr": "venues d'Angleterre, d'Arabie saoudite"
+              }
+            },
+            {
+              "text": {
+                "en": "and forests around the world.",
+                "es": "y bosques de todo el mundo.",
+                "fr": "et de forêts du monde entier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A mini sailboat built by school students",
+                "es": "Un pequeño velero construido por escolares",
+                "fr": "Un mini-voilier construit par des collégiens"
+              }
+            },
+            {
+              "text": {
+                "en": "has crossed the Atlantic.",
+                "es": "ha cruzado el Atlántico.",
+                "fr": "a traversé l'Atlantique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Students at Newport Middle School,",
+                "es": "Los alumnos del colegio Newport,",
+                "fr": "Des élèves du collège de Newport,"
+              }
+            },
+            {
+              "text": {
+                "en": "in North Carolina, made it after school",
+                "es": "en Carolina del Norte, lo hicieron después de clase",
+                "fr": "en Caroline du Nord, l'ont fabriqué après les cours"
+              }
+            },
+            {
+              "text": {
+                "en": "with their science teacher.",
+                "es": "con su profesor de ciencias.",
+                "fr": "avec leur professeur de sciences."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They named it Mr Boat-Jangles.",
+                "es": "Lo llamaron Mr Boat-Jangles.",
+                "fr": "Ils l'ont baptisé Mr Boat-Jangles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In June, a fishing crew carried it",
+                "es": "En junio, la tripulación de un pesquero lo llevó",
+                "fr": "En juin, l'équipage d'un bateau de pêche l'a emmené"
+              }
+            },
+            {
+              "text": {
+                "en": "about 64 kilometres out to sea",
+                "es": "a unos 64 kilómetros de la costa",
+                "fr": "à environ 64 kilomètres au large"
+              }
+            },
+            {
+              "text": {
+                "en": "and let it go.",
+                "es": "y lo soltó.",
+                "fr": "et l'a laissé partir."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "After 197 days,",
+                "es": "Tras 197 días,",
+                "fr": "Après 197 jours,"
+              }
+            },
+            {
+              "text": {
+                "en": "it washed up on a beach in Cornwall,",
+                "es": "llegó a una playa de Cornualles,",
+                "fr": "il s'est échoué sur une plage des Cornouailles,"
+              }
+            },
+            {
+              "text": {
+                "en": "in south-west England.",
+                "es": "en el suroeste de Inglaterra.",
+                "fr": "dans le sud-ouest de l'Angleterre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The Farrelly family, from London,",
+                "es": "La familia Farrelly, de Londres,",
+                "fr": "La famille Farrelly, de Londres,"
+              }
+            },
+            {
+              "text": {
+                "en": "spotted it on a holiday walk",
+                "es": "lo vio durante un paseo en vacaciones",
+                "fr": "l'a repéré lors d'une promenade de vacances"
+              }
+            },
+            {
+              "text": {
+                "en": "and found contact details on board.",
+                "es": "y encontró a bordo unos datos de contacto.",
+                "fr": "et a trouvé des coordonnées à bord."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The charity behind the project",
+                "es": "La organización benéfica responsable del proyecto",
+                "fr": "L'association à l'origine du projet"
+              }
+            },
+            {
+              "text": {
+                "en": "hopes these boats will help children",
+                "es": "espera que estos barcos ayuden a los niños",
+                "fr": "espère que ces bateaux aideront les enfants"
+              }
+            },
+            {
+              "text": {
+                "en": "make friends in other countries.",
+                "es": "a hacer amigos en otros países.",
+                "fr": "à se faire des amis dans d'autres pays."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Two caracals have returned",
+                "es": "Dos caracales han vuelto",
+                "fr": "Deux caracals sont de retour"
+              }
+            },
+            {
+              "text": {
+                "en": "to a nature reserve in Saudi Arabia.",
+                "es": "a una reserva natural de Arabia Saudí.",
+                "fr": "dans une réserve naturelle d'Arabie saoudite."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "These medium-sized wild cats",
+                "es": "Estos felinos salvajes de tamaño mediano",
+                "fr": "Ces félins sauvages de taille moyenne"
+              }
+            },
+            {
+              "text": {
+                "en": "had not been recorded",
+                "es": "no se habían registrado",
+                "fr": "n'avaient plus été signalés"
+              }
+            },
+            {
+              "text": {
+                "en": "in the country's north-west since the 1990s.",
+                "es": "en el noroeste del país desde los años noventa.",
+                "fr": "dans le nord-ouest du pays depuis les années 1990."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The female, Aziza, was the first cub",
+                "es": "La hembra, Aziza, fue la primera cría",
+                "fr": "La femelle, Aziza, est le premier petit"
+              }
+            },
+            {
+              "text": {
+                "en": "born in a special breeding programme,",
+                "es": "nacida en un programa especial de reproducción,",
+                "fr": "né dans un programme de reproduction spécial,"
+              }
+            },
+            {
+              "text": {
+                "en": "and her name means precious.",
+                "es": "y su nombre significa «preciosa».",
+                "fr": "et son nom signifie «précieuse»."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The male, Ater,",
+                "es": "El macho, Ater,",
+                "fr": "Le mâle, Ater,"
+              }
+            },
+            {
+              "text": {
+                "en": "is named after a famous sandstone peak.",
+                "es": "lleva el nombre de un famoso pico de arenisca.",
+                "fr": "porte le nom d'un célèbre piton de grès."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "For now, they live in large enclosures,",
+                "es": "Por ahora viven en grandes recintos,",
+                "fr": "Pour l'instant, ils vivent dans de grands enclos,"
+              }
+            },
+            {
+              "text": {
+                "en": "where rangers watch them by camera",
+                "es": "donde los guardas los vigilan con cámaras",
+                "fr": "où les gardes les surveillent par caméra"
+              }
+            },
+            {
+              "text": {
+                "en": "and keep their distance.",
+                "es": "y mantienen las distancias.",
+                "fr": "et gardent leurs distances."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are slowly getting used",
+                "es": "Poco a poco se acostumbran",
+                "fr": "Ils s'habituent peu à peu"
+              }
+            },
+            {
+              "text": {
+                "en": "to live prey, such as hares.",
+                "es": "a las presas vivas, como las liebres.",
+                "fr": "à des proies vivantes, comme les lièvres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "If they can hunt well enough,",
+                "es": "Si cazan lo bastante bien,",
+                "fr": "S'ils chassent assez bien,"
+              }
+            },
+            {
+              "text": {
+                "en": "they will be released into the wild.",
+                "es": "serán puestos en libertad.",
+                "fr": "ils seront relâchés dans la nature."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Trees around the world",
+                "es": "Los árboles de todo el mundo",
+                "fr": "Les arbres du monde entier"
+              }
+            },
+            {
+              "text": {
+                "en": "are absorbing more carbon dioxide",
+                "es": "absorben más dióxido de carbono",
+                "fr": "absorbent plus de dioxyde de carbone"
+              }
+            },
+            {
+              "text": {
+                "en": "than they did a century ago.",
+                "es": "que hace un siglo.",
+                "fr": "qu'il y a un siècle."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "An international team studied",
+                "es": "Un equipo internacional estudió",
+                "fr": "Une équipe internationale a étudié"
+              }
+            },
+            {
+              "text": {
+                "en": "over 100 years of tree rings,",
+                "es": "más de 100 años de anillos de árboles,",
+                "fr": "plus de 100 ans de cernes d'arbres,"
+              }
+            },
+            {
+              "text": {
+                "en": "from 144 species in 500 forests.",
+                "es": "de 144 especies en 500 bosques.",
+                "fr": "issus de 144 espèces dans 500 forêts."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It found that trees now take in",
+                "es": "Descubrió que los árboles absorben ahora",
+                "fr": "Elle a découvert que les arbres absorbent aujourd'hui"
+              }
+            },
+            {
+              "text": {
+                "en": "about 25 percent more of the gas",
+                "es": "alrededor de un 25 % más de este gas",
+                "fr": "environ 25 % de plus de ce gaz"
+              }
+            },
+            {
+              "text": {
+                "en": "than in 1901.",
+                "es": "que en 1901.",
+                "fr": "qu'en 1901."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Trees use it to make food and grow,",
+                "es": "Los árboles lo usan para alimentarse y crecer,",
+                "fr": "Les arbres s'en servent pour se nourrir et grandir,"
+              }
+            },
+            {
+              "text": {
+                "en": "and forests absorb around a quarter",
+                "es": "y los bosques absorben cerca de una cuarta parte",
+                "fr": "et les forêts absorbent environ un quart"
+              }
+            },
+            {
+              "text": {
+                "en": "of the carbon that people release each year.",
+                "es": "del carbono que emitimos cada año.",
+                "fr": "du carbone que nous émettons chaque année."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The researchers say this does not always mean",
+                "es": "Los investigadores dicen que esto no siempre significa",
+                "fr": "Selon les chercheurs, cela ne veut pas toujours dire"
+              }
+            },
+            {
+              "text": {
+                "en": "that trees grow faster.",
+                "es": "que los árboles crezcan más rápido.",
+                "fr": "que les arbres poussent plus vite."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Even so, their results will help",
+                "es": "Aun así, sus resultados ayudarán",
+                "fr": "Leurs résultats aideront tout de même"
+              }
+            },
+            {
+              "text": {
+                "en": "to improve forecasts",
+                "es": "a mejorar las previsiones",
+                "fr": "à mieux prévoir"
+              }
+            },
+            {
+              "text": {
+                "en": "of how forests store carbon.",
+                "es": "sobre cómo almacenan carbono los bosques.",
+                "fr": "comment les forêts stockent le carbone."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Friday.",
+                "es": "y que tengas un buen viernes.",
+                "fr": "et bon vendredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

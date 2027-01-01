@@ -1,0 +1,412 @@
+{
+  "id": "brief-2027-01-01-simple",
+  "title": {
+    "en": "Good news, 1 January",
+    "es": "Buenas noticias, 1 de enero",
+    "fr": "Bonnes nouvelles, 1er janvier"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: Middle School's Mini-Sailboat Project 'Mr. Boat-Jangles' Completes 197-day Trip, Lands in England (Good News Network, 1 January 2027, first reported by WCTI); ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert (Good News Network, 30 December 2026, from the Prince Mohammed bin Salman Royal Reserve); Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows (Good News Network, 31 December 2026, from Oregon State University research published in Science Advances). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/; https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/; https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/; https://wcti12.com/news/local/newport-middle-students-mini-boat-washes-ashore-in-cornwall-after-197-day-voyage; https://www.science.org/doi/10.1126/sciadv.aem9401",
+  "readingLevel": "Beginner",
+  "blurb": {
+    "en": "A school's little boat crosses the Atlantic to England, rare wild cats return to a reserve in Saudi Arabia, and trees around the world take in more carbon dioxide than a century ago.",
+    "es": "El barquito de un colegio cruza el Atlántico hasta Inglaterra, unos felinos poco comunes vuelven a una reserva de Arabia Saudí y los árboles de todo el mundo absorben más dióxido de carbono que hace un siglo.",
+    "fr": "Le petit bateau d'un collège traverse l'Atlantique jusqu'en Angleterre, des félins rares reviennent dans une réserve d'Arabie saoudite et les arbres du monde entier absorbent plus de dioxyde de carbone qu'il y a un siècle."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning.",
+                "es": "Buenos días.",
+                "fr": "Bonjour."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Here is your good news",
+                "es": "Aquí tienes tus buenas noticias",
+                "fr": "Voici vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Friday 1 January.",
+                "es": "del viernes 1 de enero.",
+                "fr": "du vendredi 1er janvier."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A little boat from a school",
+                "es": "Un barquito hecho en un colegio",
+                "fr": "Un petit bateau fabriqué dans un collège"
+              }
+            },
+            {
+              "text": {
+                "en": "has crossed the Atlantic Ocean.",
+                "es": "ha cruzado el océano Atlántico.",
+                "fr": "a traversé l'océan Atlantique."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Students in North Carolina built it.",
+                "es": "Lo construyeron unos alumnos de Carolina del Norte.",
+                "fr": "Des élèves de Caroline du Nord l'ont construit."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They named it Mr Boat-Jangles.",
+                "es": "Lo llamaron Mr Boat-Jangles.",
+                "fr": "Ils l'ont appelé Mr Boat-Jangles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "In June, a fishing boat",
+                "es": "En junio, un barco de pesca",
+                "fr": "En juin, un bateau de pêche"
+              }
+            },
+            {
+              "text": {
+                "en": "took it out to sea.",
+                "es": "lo llevó mar adentro.",
+                "fr": "l'a emmené au large."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "It travelled alone",
+                "es": "Viajó solo",
+                "fr": "Il a voyagé seul"
+              }
+            },
+            {
+              "text": {
+                "en": "for 197 days.",
+                "es": "durante 197 días.",
+                "fr": "pendant 197 jours."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then a family from London",
+                "es": "Después, una familia de Londres",
+                "fr": "Puis une famille de Londres"
+              }
+            },
+            {
+              "text": {
+                "en": "found it on a beach",
+                "es": "lo encontró en una playa",
+                "fr": "l'a trouvé sur une plage"
+              }
+            },
+            {
+              "text": {
+                "en": "in Cornwall, England.",
+                "es": "de Cornualles, en Inglaterra.",
+                "fr": "des Cornouailles, en Angleterre."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They took it home.",
+                "es": "Se lo llevaron a casa.",
+                "fr": "Elle l'a emporté à la maison."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Two rare wild cats",
+                "es": "Dos felinos salvajes poco comunes",
+                "fr": "Deux félins sauvages rares"
+              }
+            },
+            {
+              "text": {
+                "en": "are back in north-west Saudi Arabia.",
+                "es": "han vuelto al noroeste de Arabia Saudí.",
+                "fr": "sont de retour dans le nord-ouest de l'Arabie saoudite."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are called caracals.",
+                "es": "Se llaman caracales.",
+                "fr": "Ce sont des caracals."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Nobody had recorded one there",
+                "es": "Nadie había registrado ninguno allí",
+                "fr": "Personne n'en avait signalé là-bas"
+              }
+            },
+            {
+              "text": {
+                "en": "since the 1990s.",
+                "es": "desde los años noventa.",
+                "fr": "depuis les années 1990."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The female is Aziza,",
+                "es": "La hembra se llama Aziza",
+                "fr": "La femelle s'appelle Aziza,"
+              }
+            },
+            {
+              "text": {
+                "en": "and the male is Ater.",
+                "es": "y el macho, Ater.",
+                "fr": "et le mâle, Ater."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "For now, they live",
+                "es": "Por ahora viven",
+                "fr": "Pour l'instant, ils vivent"
+              }
+            },
+            {
+              "text": {
+                "en": "in large, safe enclosures.",
+                "es": "en recintos grandes y seguros.",
+                "fr": "dans de grands enclos protégés."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are learning to hunt.",
+                "es": "Están aprendiendo a cazar.",
+                "fr": "Ils apprennent à chasser."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "If all goes well,",
+                "es": "Si todo va bien,",
+                "fr": "Si tout va bien,"
+              }
+            },
+            {
+              "text": {
+                "en": "they will go free.",
+                "es": "quedarán en libertad.",
+                "fr": "ils seront remis en liberté."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Trees now take in",
+                "es": "Los árboles absorben ahora",
+                "fr": "Les arbres absorbent aujourd'hui"
+              }
+            },
+            {
+              "text": {
+                "en": "more carbon dioxide",
+                "es": "más dióxido de carbono",
+                "fr": "plus de dioxyde de carbone"
+              }
+            },
+            {
+              "text": {
+                "en": "than a century ago.",
+                "es": "que hace un siglo.",
+                "fr": "qu'il y a un siècle."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Scientists studied tree rings",
+                "es": "Unos científicos estudiaron los anillos de los árboles",
+                "fr": "Des scientifiques ont étudié les cernes des arbres"
+              }
+            },
+            {
+              "text": {
+                "en": "from 500 forests.",
+                "es": "de 500 bosques.",
+                "fr": "de 500 forêts."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They looked at 144 kinds of tree.",
+                "es": "Analizaron 144 especies de árboles.",
+                "fr": "Ils ont examiné 144 espèces d'arbres."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Trees take in 25 percent more of this gas",
+                "es": "Los árboles absorben un 25 % más de este gas",
+                "fr": "Les arbres absorbent 25 % de plus de ce gaz"
+              }
+            },
+            {
+              "text": {
+                "en": "than in 1901.",
+                "es": "que en 1901.",
+                "fr": "qu'en 1901."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They use it to make food.",
+                "es": "Lo usan para producir su alimento.",
+                "fr": "Ils l'utilisent pour fabriquer leur nourriture."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "This helps the planet,",
+                "es": "Esto ayuda al planeta,",
+                "fr": "Cela aide la planète,"
+              }
+            },
+            {
+              "text": {
+                "en": "because too much of the gas",
+                "es": "porque demasiada cantidad de este gas",
+                "fr": "car trop de ce gaz"
+              }
+            },
+            {
+              "text": {
+                "en": "makes it warmer.",
+                "es": "lo calienta.",
+                "fr": "la réchauffe."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Have a lovely Friday.",
+                "es": "Que tengas un buen viernes.",
+                "fr": "Passez un bon vendredi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
