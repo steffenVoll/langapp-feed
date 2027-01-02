@@ -1,0 +1,531 @@
+{
+  "id": "brief-2027-01-02-standard",
+  "title": {
+    "en": "Good news, 2 January",
+    "es": "Buenas noticias, 2 de enero",
+    "fr": "Bonnes nouvelles, 2 janvier"
+  },
+  "author": "Good news brief",
+  "sourceLanguage": "en",
+  "attribution": "Written for this app from news reports: These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century (Good News Network, 1 January 2027, first reported by the Guardian); Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ (Good News Network, 1 January 2027, first reported by the Tennessean); Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation (Good News Network, 31 December 2026, from CapeNature). Spanish and French translations written for this app.",
+  "license": "Original text written for this project from the facts in the cited news reports; no wording copied. Spanish and French translations written for this project. Source notes: https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/; https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/; https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/; https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century; https://eu.tennessean.com/story/news/2026/12/21/vintage-organ-in-tiny-tn-town-makes-joyful-noise-again-thanks-to-teen/93279294007/; https://www.capenature.co.za/news/2026/western-capes-protected-area-network-grows-by-over-9-500-hectares",
+  "readingLevel": "Intermediate",
+  "blurb": {
+    "en": "Wildcat kittens are born in the English countryside, a teenager in Tennessee helps to bring an old church organ back to life, and landowners in South Africa give wild flowers a safe home.",
+    "es": "Nacen crías de gato montés en la campiña inglesa, un adolescente de Tennessee ayuda a devolver la vida a un viejo órgano de iglesia y unos propietarios de Sudáfrica ofrecen un hogar seguro a las flores silvestres.",
+    "fr": "Des chatons sauvages naissent dans la campagne anglaise, un adolescent du Tennessee aide à redonner vie à un vieil orgue d'église et des propriétaires sud-africains offrent un refuge aux fleurs sauvages."
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Good morning,",
+                "es": "Buenos días,",
+                "fr": "Bonjour,"
+              }
+            },
+            {
+              "text": {
+                "en": "and welcome to your good news",
+                "es": "y bienvenido a tus buenas noticias",
+                "fr": "et bienvenue dans vos bonnes nouvelles"
+              }
+            },
+            {
+              "text": {
+                "en": "for Saturday 2 January.",
+                "es": "del sábado 2 de enero.",
+                "fr": "du samedi 2 janvier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Three stories today,",
+                "es": "Hoy, tres historias,",
+                "fr": "Trois histoires aujourd'hui,"
+              }
+            },
+            {
+              "text": {
+                "en": "from England, the United States",
+                "es": "de Inglaterra, Estados Unidos",
+                "fr": "venues d'Angleterre, des États-Unis"
+              }
+            },
+            {
+              "text": {
+                "en": "and South Africa.",
+                "es": "y Sudáfrica.",
+                "fr": "et d'Afrique du Sud."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Wildcats have bred in the English countryside",
+                "es": "Los gatos monteses han criado en la campiña inglesa",
+                "fr": "Des chats sauvages se sont reproduits dans la campagne anglaise"
+              }
+            },
+            {
+              "text": {
+                "en": "for the first time in over a century.",
+                "es": "por primera vez en más de un siglo.",
+                "fr": "pour la première fois depuis plus d'un siècle."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "These shy hunters once lived across the country,",
+                "es": "Estos tímidos cazadores vivían antes por todo el país,",
+                "fr": "Ces chasseurs discrets vivaient autrefois dans tout le pays,"
+              }
+            },
+            {
+              "text": {
+                "en": "but people killed so many",
+                "es": "pero la gente mató a tantos",
+                "fr": "mais on en a tué un si grand nombre"
+              }
+            },
+            {
+              "text": {
+                "en": "that they disappeared.",
+                "es": "que desaparecieron.",
+                "fr": "qu'ils ont disparu."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Since late 2025,",
+                "es": "Desde finales de 2025,",
+                "fr": "Depuis fin 2025,"
+              }
+            },
+            {
+              "text": {
+                "en": "a group called Keep It Wild",
+                "es": "un grupo llamado Keep It Wild",
+                "fr": "un groupe appelé Keep It Wild"
+              }
+            },
+            {
+              "text": {
+                "en": "has released 36 of them in Somerset,",
+                "es": "ha soltado 36 en Somerset,",
+                "fr": "en a relâché 36 dans le Somerset,"
+              }
+            },
+            {
+              "text": {
+                "en": "with the help of local landowners.",
+                "es": "con la ayuda de propietarios de la zona.",
+                "fr": "avec l'aide de propriétaires locaux."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Last summer, kittens were born,",
+                "es": "El verano pasado nacieron crías,",
+                "fr": "L'été dernier, des petits sont nés,"
+              }
+            },
+            {
+              "text": {
+                "en": "and hidden cameras filmed them in the woods.",
+                "es": "y unas cámaras ocultas las grabaron en el bosque.",
+                "fr": "et des caméras cachées les ont filmés dans les bois."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Some farmers have lost chickens,",
+                "es": "Algunos granjeros han perdido gallinas,",
+                "fr": "Des agriculteurs ont perdu des poules,"
+              }
+            },
+            {
+              "text": {
+                "en": "but one says he has also seen",
+                "es": "pero uno dice que también ha visto",
+                "fr": "mais l'un d'eux dit avoir aussi vu"
+              }
+            },
+            {
+              "text": {
+                "en": "more birds and insects.",
+                "es": "más pájaros e insectos.",
+                "fr": "plus d'oiseaux et d'insectes."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The cats are now spreading",
+                "es": "Ahora los gatos se están extendiendo",
+                "fr": "Les chats s'étendent maintenant"
+              }
+            },
+            {
+              "text": {
+                "en": "into the next county, Wiltshire.",
+                "es": "al condado vecino, Wiltshire.",
+                "fr": "au comté voisin, le Wiltshire."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A teenager has helped to bring",
+                "es": "Un adolescente ha ayudado a devolver",
+                "fr": "Un adolescent a aidé à redonner"
+              }
+            },
+            {
+              "text": {
+                "en": "a 136-year-old church organ back to life.",
+                "es": "la vida a un órgano de iglesia de 136 años.",
+                "fr": "vie à un orgue d'église de 136 ans."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Dominic Botea, who is 16,",
+                "es": "Dominic Botea, de 16 años,",
+                "fr": "Dominic Botea, 16 ans,"
+              }
+            },
+            {
+              "text": {
+                "en": "fell in love with organs",
+                "es": "se enamoró de los órganos",
+                "fr": "est tombé amoureux de l'orgue"
+              }
+            },
+            {
+              "text": {
+                "en": "at a concert in Romania last July.",
+                "es": "en un concierto en Rumanía el pasado julio.",
+                "fr": "lors d'un concert en Roumanie en juillet dernier."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Near his school in Bell Buckle, Tennessee,",
+                "es": "Cerca de su colegio en Bell Buckle, Tennessee,",
+                "fr": "Près de son lycée à Bell Buckle, dans le Tennessee,"
+              }
+            },
+            {
+              "text": {
+                "en": "he found a church with an old one.",
+                "es": "encontró una iglesia que tenía uno antiguo.",
+                "fr": "il a trouvé une église qui en possédait un ancien."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Nobody had played it at a service since 2019,",
+                "es": "Nadie lo había tocado en un servicio desde 2019",
+                "fr": "Personne n'en avait joué à un office depuis 2019,"
+              }
+            },
+            {
+              "text": {
+                "en": "and repairs seemed too expensive.",
+                "es": "y repararlo parecía demasiado caro.",
+                "fr": "et les réparations semblaient trop chères."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Dominic studied hard and tried to fix it,",
+                "es": "Dominic estudió mucho e intentó arreglarlo,",
+                "fr": "Dominic a beaucoup étudié et a essayé de le réparer,"
+              }
+            },
+            {
+              "text": {
+                "en": "but without success.",
+                "es": "pero sin éxito.",
+                "fr": "mais sans succès."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Then Jeff Milnar, a professional repairer,",
+                "es": "Entonces Jeff Milnar, un reparador profesional,",
+                "fr": "Puis Jeff Milnar, un réparateur professionnel,"
+              }
+            },
+            {
+              "text": {
+                "en": "helped him to find the problem.",
+                "es": "lo ayudó a encontrar el problema.",
+                "fr": "l'a aidé à trouver le problème."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The day after it worked again,",
+                "es": "Al día siguiente de que volviera a funcionar,",
+                "fr": "Le lendemain de sa remise en marche,"
+              }
+            },
+            {
+              "text": {
+                "en": "Dominic played at the Sunday service,",
+                "es": "Dominic tocó en el servicio del domingo",
+                "fr": "Dominic a joué à l'office du dimanche,"
+              }
+            },
+            {
+              "text": {
+                "en": "and several people were in tears.",
+                "es": "y varias personas acabaron llorando.",
+                "fr": "et plusieurs personnes étaient en larmes."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Landowners in South Africa",
+                "es": "Unos propietarios de Sudáfrica",
+                "fr": "Des propriétaires sud-africains"
+              }
+            },
+            {
+              "text": {
+                "en": "have helped to create five nature reserves.",
+                "es": "han ayudado a crear cinco reservas naturales.",
+                "fr": "ont aidé à créer cinq réserves naturelles."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "They are all in the Western Cape,",
+                "es": "Todas están en el Cabo Occidental,",
+                "fr": "Elles sont toutes au Cap-Occidental,"
+              }
+            },
+            {
+              "text": {
+                "en": "where millions of wild flowers",
+                "es": "donde millones de flores silvestres",
+                "fr": "où des millions de fleurs sauvages"
+              }
+            },
+            {
+              "text": {
+                "en": "cover the land every year.",
+                "es": "cubren la tierra cada año.",
+                "fr": "couvrent la terre chaque année."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The region has about 9,500 plant species,",
+                "es": "La región tiene unas 9500 especies de plantas,",
+                "fr": "La région compte environ 9 500 espèces de plantes,"
+              }
+            },
+            {
+              "text": {
+                "en": "and 70 percent of them",
+                "es": "y el 70 % de ellas",
+                "fr": "et 70 % d'entre elles"
+              }
+            },
+            {
+              "text": {
+                "en": "grow nowhere else in the world.",
+                "es": "no crece en ningún otro lugar del mundo.",
+                "fr": "ne poussent nulle part ailleurs au monde."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "The owners volunteered to protect their land",
+                "es": "Los dueños se ofrecieron a proteger sus tierras",
+                "fr": "Les propriétaires ont accepté de protéger leurs terres"
+              }
+            },
+            {
+              "text": {
+                "en": "for the long term,",
+                "es": "a largo plazo,",
+                "fr": "à long terme,"
+              }
+            },
+            {
+              "text": {
+                "en": "working with an organisation called CapeNature.",
+                "es": "en colaboración con una organización llamada CapeNature.",
+                "fr": "en collaboration avec un organisme appelé CapeNature."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Together, the new reserves cover",
+                "es": "En total, las nuevas reservas ocupan",
+                "fr": "Au total, les nouvelles réserves couvrent"
+              }
+            },
+            {
+              "text": {
+                "en": "more than 9,000 hectares.",
+                "es": "más de 9000 hectáreas.",
+                "fr": "plus de 9 000 hectares."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "One has a green river corridor",
+                "es": "Una tiene un corredor verde junto al río",
+                "fr": "L'une d'elles a un couloir vert le long d'une rivière"
+              }
+            },
+            {
+              "text": {
+                "en": "that lets animals move",
+                "es": "que permite a los animales moverse",
+                "fr": "qui permet aux animaux de circuler"
+              }
+            },
+            {
+              "text": {
+                "en": "between protected areas.",
+                "es": "entre zonas protegidas.",
+                "fr": "entre des zones protégées."
+              }
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Another 15 sites could follow soon.",
+                "es": "Otros 15 lugares podrían sumarse pronto.",
+                "fr": "Quinze autres sites pourraient bientôt suivre."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Thanks for listening,",
+                "es": "Gracias por escuchar",
+                "fr": "Merci de votre écoute,"
+              }
+            },
+            {
+              "text": {
+                "en": "and have a good Saturday.",
+                "es": "y que tengas un buen sábado.",
+                "fr": "et bon samedi."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
